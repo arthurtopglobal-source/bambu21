@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bambú 21 · Calistenia Asiática para Mujeres 40+</title>
+<meta name="description" content="Test de 1 minuto: recibe tu plan de Calistenia Asiática de 21 días, en casa, sin equipo y sin dolor de rodillas ni espalda.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/woman-calisthenics-v2.webp">
+<style>
+/* =========================================================
+   DESIGN SYSTEM (mesmo padrão do quiz de referência)
+   ========================================================= */
+:root{
+  --bg:#fafafa; --fg:#262b35; --card:#fff; --muted:#f3f4f6; --muted-fg:#6b7280; --border:#e5e7eb;
+  --primary:#d14775; --primary-rgb:209,71,117; --primary-fg:#fff;
+  --p05:rgba(209,71,117,.05); --p10:rgba(209,71,117,.10); --p20:rgba(209,71,117,.20); --p35:rgba(209,71,117,.35); --p40:rgba(209,71,117,.40);
+  --green:#22c55e; --orange:#f97316; --blue:#0080ff; --red:#ef4444;
+  --shadow:0 2px 8px rgba(0,0,0,.08); --shadow-lg:0 4px 20px rgba(0,0,0,.10);
+  --r-lg:8px; --r-xl:12px; --r-2xl:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0;border:0 solid}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{font-family:Poppins,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--fg);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;overflow-x:hidden}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;cursor:pointer;-webkit-appearance:none}
+.tp{color:var(--primary)}
+.mfg{color:var(--muted-fg)}
+strong{color:var(--fg);font-weight:700}
+
+/* ---------- header ---------- */
+header{position:relative;display:flex;align-items:center;justify-content:center;padding:12px 16px;background:var(--card);z-index:40}
+.back{position:absolute;left:16px;padding:8px;border-radius:var(--r-lg);transition:background-color .15s;visibility:hidden;display:flex}
+.back:hover{background:var(--muted)}
+.back svg{width:24px;height:24px}
+.brand{display:flex;align-items:center;gap:6px}
+.brand b{font-family:Anton,Impact,sans-serif;font-weight:400;color:var(--primary);letter-spacing:.025em;font-size:30px;line-height:1.1}
+.brand span{font-size:12px;background:var(--muted);color:var(--muted-fg);padding:2px 8px;border-radius:4px}
+.progress{height:4px;background:#e2e4e9}
+.progress i{display:block;height:100%;width:0;background:var(--primary);border-radius:0 4px 4px 0;transition:width .4s ease}
+
+/* ---------- layout ---------- */
+main{flex:1;display:flex;flex-direction:column}
+.screen{flex:1;width:100%;padding:24px 16px 120px;animation:slideUp .35s ease-out both}
+@media (max-width:359px){header{padding:10px 12px}.back{left:8px}.brand b{font-size:24px}.brand span{font-size:10px;padding:2px 6px}.screen{padding-left:12px;padding-right:12px}.opt{padding:14px 12px;gap:10px}.opt .tx b{font-size:15px}.agebtn{font-size:15px;padding:12px}h1.big{font-size:25px}h1.mid{font-size:22px}}
+.screen.nocta{padding-bottom:32px}
+.wrap{max-width:448px;margin:0 auto;width:100%}
+@keyframes slideUp{0%{opacity:0;transform:translateY(20px)}100%{opacity:1;transform:none}}
+@keyframes fadeIn{0%{opacity:0}100%{opacity:1}}
+.fade{animation:fadeIn .3s ease-out both}
+
+h1.q{font-size:20px;line-height:1.35;font-weight:700;text-align:center;margin-bottom:4px}
+h1.big{font-size:28.8px;line-height:1.2;font-weight:800;text-align:center}
+h1.mid{font-size:25.6px;line-height:1.2;font-weight:800;text-align:center}
+p.sub{font-size:14px;line-height:1.45;color:var(--muted-fg);text-align:center;margin:4px auto 20px;max-width:448px}
+p.lead{font-size:16px;line-height:1.625;color:var(--muted-fg);text-align:center}
+
+/* ---------- opção (card) ---------- */
+.opts{display:flex;flex-direction:column;gap:12px}
+.opt{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:var(--card);border:1px solid var(--p35);border-radius:var(--r-xl);padding:16px;box-shadow:var(--shadow);transition:all .2s ease;position:relative;overflow:hidden}
+.opt:hover{border-color:var(--primary);box-shadow:var(--shadow-lg)}
+.opt:active{transform:scale(.98)}
+.opt.sel{border-color:var(--primary);background:var(--p05);box-shadow:0 0 0 1px var(--primary),var(--shadow-lg)}
+.opt.img{padding:8px}
+.opt .tx{flex:1;min-width:0}
+.opt .tx b{display:block;font-weight:600;font-size:16px;line-height:1.4}
+.opt .tx small{display:block;font-size:14px;color:var(--muted-fg);margin-top:2px;line-height:1.35}
+.opt .th{width:64px;height:64px;border-radius:var(--r-lg);overflow:hidden;flex:none;background:var(--muted)}
+.opt .th img{width:100%;height:100%;object-fit:cover}
+.opt .ic{width:40px;height:40px;border-radius:var(--r-lg);background:var(--muted);display:flex;align-items:center;justify-content:center;flex:none;font-size:20px}
+.opt .emo{font-size:24px;flex:none;line-height:1}
+.opt .chev{width:20px;height:20px;color:var(--muted-fg);flex:none}
+.opt .box{width:24px;height:24px;border-radius:6px;border:2px solid rgba(107,114,128,.3);display:flex;align-items:center;justify-content:center;flex:none;transition:all .15s;color:#fff}
+.opt .box svg{width:16px;height:16px;opacity:0;transform:scale(.5);transition:all .15s}
+.opt.sel .box{background:var(--primary);border-color:var(--primary)}
+.opt.sel .box svg{opacity:1;transform:none}
+/* ripple no clique */
+.rip{position:absolute;border-radius:50%;background:rgba(var(--primary-rgb),.18);transform:scale(0);animation:rip .55s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+
+/* grid com imagem grande */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gcard{background:var(--card);border:1px solid var(--p35);border-radius:var(--r-2xl);padding:12px;box-shadow:var(--shadow);transition:all .2s ease;display:flex;flex-direction:column;align-items:center;position:relative;overflow:hidden}
+.gcard:hover{border-color:var(--primary);box-shadow:var(--shadow-lg)}
+.gcard:active{transform:scale(.98)}
+.gcard.sel{border-color:var(--primary);background:var(--p05);box-shadow:0 0 0 1px var(--primary),var(--shadow-lg)}
+.gcard .ph{width:100%;aspect-ratio:1/1;border-radius:var(--r-xl);overflow:hidden;background:var(--muted);margin-bottom:12px}
+.gcard .ph img{width:100%;height:100%;object-fit:cover}
+.gcard span{font-weight:600;font-size:14px;text-align:center;line-height:1.35}
+
+/* ---------- etapa 1 (idade) ---------- */
+.hero1{padding:16px 16px 24px;overflow-x:clip;position:relative}
+.hero1 .ttl{text-align:center;margin-bottom:16px;position:relative;z-index:10}
+.hero1 .tag{margin-top:12px;font-size:14px;color:var(--muted-fg);letter-spacing:.02em}
+.hero1 .ask{margin-top:12px;font-size:16.8px;font-weight:700}
+.stage{position:relative;width:100%;aspect-ratio:1/0.9;clip-path:inset(-600px -600px 0 -600px)}
+.stage .model{position:absolute;pointer-events:none;z-index:0;width:150%;left:-16%;top:0;transform:translateY(-21%)}
+.stage .model img{width:100%;height:auto}
+.agebtns{display:flex;flex-direction:column;gap:14px;width:58%;position:relative;z-index:10}
+.agebtn{background:#fff;border-radius:var(--r-xl);padding:14px 16px;font-weight:700;font-size:16px;display:flex;justify-content:space-between;align-items:center;border:.75px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,.10);width:100%;text-align:left;min-height:56px;transition:all .2s;position:relative;overflow:hidden}
+.agebtn:hover{background:var(--p05)}
+.agebtn:active{transform:scale(.98)}
+.agebtn.sel{background:var(--p10)}
+.agebtn svg{width:20px;height:20px;color:var(--muted-fg);flex:none}
+.pinknote{background:var(--p10);border:1px solid var(--p40);border-radius:var(--r-xl);padding:10px 16px;text-align:center;font-size:13px;font-weight:700;line-height:1.4;margin-top:8px;position:relative;z-index:10}
+.legal{margin-top:8px;text-align:center;font-size:12px;color:var(--muted-fg);line-height:1.4;position:relative;z-index:10}
+.legal a{color:var(--muted-fg);text-decoration:underline}
+
+/* ---------- etapa com modelo ao lado ---------- */
+.side{position:relative;width:100%;max-width:448px;margin:0 auto;aspect-ratio:1/1.32;overflow:hidden}
+.side .model{position:absolute;pointer-events:none;z-index:0;width:118%;left:-52%;top:0;transform:translateY(-19%)}
+.side .model img{width:100%;height:auto}
+.side .opts{width:58%;margin-left:auto;margin-top:8%;position:relative;z-index:10}
+.split{position:relative;width:100%;aspect-ratio:1/1.3;max-width:448px;margin:0 auto}
+.split .opts{position:absolute;left:0;top:0;width:54%;z-index:10}
+.split img{position:absolute;right:-16px;top:0;height:100%;width:60%;object-fit:cover;object-position:52% top;pointer-events:none}
+
+/* ---------- info ---------- */
+.info{display:flex;flex-direction:column;align-items:center;text-align:center}
+.info .pic{width:90%;border-radius:var(--r-2xl);box-shadow:var(--shadow-lg);margin-bottom:12px;object-fit:contain;background:#fff}
+.info .pic.full{width:100%;margin-bottom:24px}
+.info h1{font-size:20px;font-weight:700;line-height:1.35;margin-bottom:12px}
+.info h1.xl{font-size:24px}
+
+/* imagem de topo em perguntas */
+.qpic{width:100%;max-height:240px;object-fit:contain;border-radius:var(--r-2xl);margin:0 auto 16px;background:#fff;box-shadow:var(--shadow)}
+
+/* ---------- toggle ---------- */
+.toggle{display:flex;align-items:center;gap:12px;margin-bottom:16px;cursor:pointer;user-select:none}
+.sw{width:44px;height:24px;border-radius:999px;background:var(--border);position:relative;transition:background-color .2s;flex:none}
+.sw:after{content:"";position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.2);transition:transform .2s}
+.toggle.on .sw{background:var(--primary)}
+.toggle.on .sw:after{transform:translateX(20px)}
+.toggle span{font-weight:500}
+
+/* ---------- CTA fixo ---------- */
+.cta{position:fixed;bottom:0;left:0;right:0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));z-index:50;background:linear-gradient(180deg,rgba(250,250,250,0),var(--bg) 40%)}
+.cta .wrap{max-width:448px}
+.btn{width:100%;padding:16px 24px;border-radius:var(--r-xl);font-weight:600;font-size:16px;letter-spacing:.025em;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--primary);color:var(--primary-fg);transition:all .2s;text-decoration:none;position:relative;overflow:hidden}
+.btn:hover{background:rgba(var(--primary-rgb),.9)}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.5;cursor:not-allowed;animation:none}
+.btn-pulse:not(:disabled){animation:btnPulse 1.8s ease-out infinite}
+@keyframes btnPulse{0%{box-shadow:0 0 0 0 rgba(var(--primary-rgb),.55)}70%{box-shadow:0 0 0 14px rgba(var(--primary-rgb),0)}100%{box-shadow:0 0 0 0 rgba(var(--primary-rgb),0)}}
+.btn.green{background:var(--green)}
+.btn.green.btn-pulse:not(:disabled){animation:btnPulseG 1.8s ease-out infinite}
+@keyframes btnPulseG{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}70%{box-shadow:0 0 0 14px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+
+/* ---------- régua (altura/peso) ---------- */
+.units{display:flex;justify-content:center;gap:8px;margin-bottom:16px}
+.units span{padding:8px 24px;border-radius:999px;font-size:14px;font-weight:500;background:var(--muted);color:var(--muted-fg)}
+.units span.on{background:var(--primary);color:#fff}
+.val{display:flex;align-items:baseline;justify-content:center;margin-bottom:16px}
+.val b{font-size:48px;font-weight:900;letter-spacing:-.025em;line-height:1}
+.val span{font-size:16px;color:rgba(107,114,128,.6);margin-left:2px}
+.ruler{position:relative;height:96px;cursor:grab;user-select:none;overflow:hidden;touch-action:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
+.ruler:active{cursor:grabbing}
+.ruler .needle{position:absolute;left:50%;top:0;width:2px;height:56px;background:var(--primary);transform:translateX(-50%);z-index:2;border-radius:2px}
+.ruler .needle:after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--primary)}
+.ruler .base{position:absolute;left:0;right:0;top:0;height:1px;background:rgba(107,114,128,.5)}
+.ruler .track{position:absolute;top:0;left:0;display:flex;align-items:flex-start;will-change:transform}
+.ruler .tk{width:10px;flex:none;display:flex;flex-direction:column;align-items:center}
+.ruler .tk i{width:1px;height:16px;background:rgba(107,114,128,.5)}
+.ruler .tk.m i{height:28px;background:rgba(107,114,128,.8)}
+.ruler .tk em{font-style:normal;font-size:12px;color:var(--muted-fg);margin-top:6px;white-space:nowrap}
+.hint{text-align:center;font-size:12px;color:var(--muted-fg);margin-top:2px}
+.bmi{border-radius:var(--r-xl);padding:12px 14px;font-size:14px;line-height:1.5;margin-top:16px;display:flex;gap:10px;align-items:flex-start}
+.bmi svg{width:18px;height:18px;flex:none;margin-top:2px}
+
+/* ---------- input ---------- */
+.txt{width:100%;border:1px solid var(--p35);border-radius:var(--r-xl);padding:16px;font:inherit;font-size:17px;outline:none;background:#fff;box-shadow:var(--shadow);transition:all .2s}
+.txt:focus{border-color:var(--primary);box-shadow:0 0 0 3px var(--p20)}
+
+/* ---------- loading ---------- */
+.lbar{width:100%;height:12px;background:var(--muted);border-radius:999px;overflow:hidden}
+.lbar i{display:block;height:100%;width:0;background:var(--primary);border-radius:999px;transition:width .2s}
+.lpct{font-size:18px;font-weight:600;margin-top:8px;text-align:center}
+.lmsg{font-size:14px;color:var(--muted-fg);margin-top:4px;min-height:40px;text-align:center}
+.car{margin:24px auto 0;width:100%;max-width:360px}
+.car .vp{position:relative;width:100%;aspect-ratio:1/1;border-radius:var(--r-2xl);overflow:hidden;background:#fff;box-shadow:var(--shadow-lg)}
+.car .sl{position:absolute;inset:0;opacity:0;transform:translateX(8%) scale(.98);transition:opacity .6s ease,transform .6s ease}
+.car .sl.on{opacity:1;transform:none}
+.car .sl.out{opacity:0;transform:translateX(-8%) scale(.98)}
+.car .sl img{width:100%;height:100%;object-fit:contain;background:#f4f1ee}
+.car .ba{position:absolute;bottom:10px;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.04em;color:#fff;background:rgba(38,43,53,.75)}
+.car .ba.a{left:10px}.car .ba.d{right:10px;background:var(--green)}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:12px}
+.dots i{width:8px;height:8px;border-radius:999px;background:#d9dbe0;transition:all .3s}
+.dots i.on{width:22px;background:var(--primary)}
+
+/* ---------- gráfico / resultado ---------- */
+.chart{position:relative;margin-bottom:24px}
+.chart svg{width:100%;height:auto;display:block}
+.chart .lb{position:absolute;border-radius:var(--r-lg);padding:6px 12px;font-size:13px;font-weight:500;box-shadow:0 1px 2px rgba(0,0,0,.06);white-space:nowrap;animation:fadeIn .5s .6s both}
+.lb.w{background:#fff;border:1px solid var(--border)}
+.lb.g{background:var(--green);color:#fff}
+.lb.r{background:var(--red);color:#fff}
+.draw{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 1.4s .2s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pill{background:#dbeafe;color:#2563eb;font-weight:700;padding:4px 8px;border-radius:4px;font-size:17px}
+.card{background:var(--card);border-radius:var(--r-xl);padding:12px;box-shadow:var(--shadow);margin-bottom:10px}
+.diag{background:var(--p10);border:1px solid var(--p20);border-radius:var(--r-xl);padding:10px 12px;margin-bottom:10px;font-size:14px;line-height:1.6}
+.gauge-top{position:relative;height:22px;margin-bottom:6px}
+.gauge-top .pin{position:absolute;top:0;transform:translateX(-50%);background:var(--fg);color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:4px;white-space:nowrap}
+.gauge-top .pin:after{content:"";position:absolute;top:100%;left:50%;transform:translateX(-50%);border:4px solid transparent;border-top-color:var(--fg)}
+.gscale{display:flex;justify-content:space-between;font-size:12px;color:var(--muted-fg);margin-bottom:4px;padding:0 2px}
+.gbar{position:relative;height:12px;border-radius:999px;background:linear-gradient(90deg,var(--blue) 0%,var(--blue) 14%,var(--green) 14%,var(--green) 40%,var(--orange) 40%,var(--orange) 60%,var(--red) 60%);margin-bottom:4px}
+.gbar .dot{position:absolute;top:0;width:12px;height:12px;background:#fff;border-radius:50%;border:2px solid var(--fg);box-shadow:0 2px 4px rgba(0,0,0,.2);transform:translateX(-50%)}
+.glab{display:flex;justify-content:space-between;font-size:10px;color:var(--muted-fg);margin-top:2px}
+.glab .on{font-weight:700;color:var(--fg)}
+.alert{background:#fef2f2;border:1px solid #fecaca;border-radius:var(--r-xl);padding:10px 12px;margin-bottom:10px;display:flex;gap:8px}
+.alert svg{width:16px;height:16px;color:var(--red);flex:none;margin-top:2px}
+.alert b{display:block;font-size:14px;color:#b91c1c;margin-bottom:2px}
+.alert p{font-size:12px;color:#dc2626;line-height:1.6}
+.rows>div{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)}
+.rows>div:last-child{border:0;padding-bottom:0}
+.rows>div:first-child{padding-top:0}
+.rows svg{width:16px;height:16px;color:var(--muted-fg);flex:none}
+.rows small{display:block;font-size:12px;color:var(--muted-fg)}
+.rows b{font-size:14px;font-weight:600}
+.cmp-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.cmp-h span{flex:1;text-align:center;font-size:14px;font-weight:500;color:var(--muted-fg)}
+.cmp{display:flex;align-items:center;justify-content:center;gap:8px}
+.cmp>div{flex:1;display:flex;justify-content:center}
+.cmp img{width:140px;height:168px;object-fit:cover;object-position:top;border-radius:var(--r-lg)}
+.arrows{display:flex;font-size:36px;font-weight:700;color:var(--muted-fg)}
+.arrows i{font-style:normal;animation:fadeIn .5s ease-out infinite alternate}
+.arrows i:nth-child(1){opacity:.4}.arrows i:nth-child(2){opacity:.6;animation-delay:.15s}.arrows i:nth-child(3){animation-delay:.3s}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
+.stats>div>div{margin-bottom:12px}
+.stats small{display:block;font-size:12px;color:var(--primary);font-weight:500;margin-bottom:2px}
+.stats b{font-size:14px;font-weight:700}
+.stats b.lg{font-size:18px}
+.lvl{display:flex;gap:4px;margin-top:6px}
+.lvl i{height:6px;flex:1;border-radius:999px;background:var(--muted)}
+.lvl i.on{background:var(--primary)}
+.promise{background:var(--p10);border:1px solid var(--p20);border-radius:var(--r-xl);padding:12px;font-size:14px;line-height:1.55}
+
+/* ---------- vsl ---------- */
+.vslp h1.q{text-align:center;margin-bottom:6px}
+.vbox{position:relative;width:100%;max-width:360px;margin:16px auto 0;aspect-ratio:404/720;border-radius:var(--r-2xl);overflow:hidden;background:#000;box-shadow:var(--shadow-lg)}
+.vbox video{width:100%;height:100%;object-fit:cover;display:block}
+.vbox .unmute{position:absolute;inset:0;margin:auto;width:78%;height:max-content;padding:16px 12px;border:0;border-radius:var(--r-2xl);background:rgba(0,0,0,.72);color:#fff;font:700 17px/1.35 inherit;cursor:pointer;animation:btnPulseG 1.8s ease-out infinite}
+.vbox .unmute small{display:block;font-weight:500;font-size:14px;opacity:.9;margin-top:4px}
+.vbox .paused{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.35);color:#fff;font-size:56px}
+.vbox.is-paused .paused{display:flex}
+.vbar{position:absolute;left:0;right:0;bottom:0;height:6px;background:rgba(255,255,255,.25)}
+.vbar i{display:block;height:100%;width:0;background:var(--primary);transition:width .25s linear}
+.vbuy{margin-top:20px;text-align:center;animation:slideUp .45s ease-out both}
+.vbuy .pr{font-size:15px;margin-bottom:12px}.vbuy .pr s{opacity:.6;margin-right:6px}.vbuy .pr b{font-size:22px;color:var(--green)}
+.vbuy .more{display:inline-block;margin-top:14px;font-size:14px;color:inherit;opacity:.75;text-decoration:underline;background:none;border:0;cursor:pointer}
+.vbuy .safe{font-size:12px;opacity:.7;margin-top:8px}
+
+/* ---------- oferta ---------- */
+.timer{position:sticky;top:0;z-index:30;background:var(--primary);color:#fff;text-align:center;padding:10px 16px;font-size:14px;font-weight:500}
+.timer b{font-size:18px;font-weight:800;margin-left:6px;font-variant-numeric:tabular-nums}
+.offer h1{font-size:22px;font-weight:800;line-height:1.25;text-align:center;margin-bottom:6px}
+.offer .heroimg{width:100%;border-radius:var(--r-2xl);margin:16px 0;box-shadow:var(--shadow-lg);aspect-ratio:4/5;object-fit:cover;object-position:top}
+.ul{list-style:none}
+.ul li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;font-size:15px;line-height:1.45;border-bottom:1px dashed var(--border)}
+.ul li:last-child{border:0}
+.ul li svg{width:20px;height:20px;flex:none;color:#fff;background:var(--green);border-radius:50%;padding:3px;margin-top:1px}
+.price{background:#fff;border:2px solid var(--primary);border-radius:var(--r-2xl);padding:24px 16px 18px;text-align:center;position:relative;margin:28px 0 16px;box-shadow:var(--shadow-lg)}
+.price .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--primary);color:#fff;font-size:12px;font-weight:700;padding:4px 14px;border-radius:999px;white-space:nowrap;letter-spacing:.04em}
+.price s{color:var(--muted-fg);font-size:15px}
+.price .now{font-size:46px;font-weight:900;color:var(--primary);line-height:1.1;letter-spacing:-.02em}
+.price .now small{font-size:16px;color:var(--fg);font-weight:600}
+.price .pm{font-size:12px;color:var(--muted-fg);margin:6px 0 16px}
+.guar{display:flex;gap:14px;align-items:center;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:var(--r-2xl);padding:14px;margin-top:14px}
+.guar .seal{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:11px;line-height:1.1;flex:none;box-shadow:0 0 0 4px #dcfce7}
+.guar .seal b{font-size:22px}
+.guar p{font-size:14px;line-height:1.5}
+.faq{margin-top:28px}
+.faq h2{font-size:20px;font-weight:700;text-align:center;margin-bottom:12px}
+details{background:#fff;border:1px solid var(--border);border-radius:var(--r-xl);margin-top:10px;box-shadow:var(--shadow);transition:border-color .2s}
+details[open]{border-color:var(--p35)}
+summary{list-style:none;padding:14px 16px;font-weight:600;font-size:15px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary svg{width:18px;height:18px;color:var(--muted-fg);transition:transform .2s;flex:none}
+details[open] summary svg{transform:rotate(180deg)}
+details p{padding:0 16px 14px;color:var(--muted-fg);font-size:14px;line-height:1.55}
+.fine{font-size:12px;color:var(--muted-fg);text-align:center;line-height:1.5;margin-top:16px}
+@media (min-width:768px){
+  h1.big{font-size:36px} h1.q{font-size:24px}
+}
+</style>
+</head>
+<body>
+<header>
+  <button class="back" id="back" aria-label="Volver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+  <div class="brand"><b>BAMBÚ 21</b><span>Calistenia Asiática</span></div>
+</header>
+<div class="progress" id="prog"><i id="bar"></i></div>
+<main id="app"></main>
+<div class="cta" id="cta" hidden><div class="wrap"><button class="btn btn-pulse" id="next">Continuar</button></div></div>
+
+<script>
+/* =========================================================
+   CONFIGURAÇÃO — edite só aqui
+   ========================================================= */
+const CONFIG = {
+  CHECKOUT_URL: "https://pay.hotmart.com/N108879508H?off=amjc8au8",   // link do checkout (Hotmart/Kiwify/etc.)
+  PIXEL_ID: "1199292036090265",                    // ID do pixel da Meta (deixe vazio para desligar)
+  PRICE: "$297",                   // preço em pesos mexicanos
+  OLD_PRICE: "$597",
+  CURRENCY: "MXN",
+  GUARANTEE_DAYS: 7,
+  OFFER_MINUTES: 10,               // cronômetro da oferta
+  TERMS_URL: "#", PRIVACY_URL: "#",
+  // VSL antes da oferta (true = mostra; para testar sem VSL use o link com ?vsl=0)
+  SHOW_VSL: true,
+  VSL_URL: "video/vsl-es.mp4",
+  VSL_POSTER: "video/vsl-poster.jpg",
+  VSL_BUTTON_AT: 289,              // segundo do vídeo em que aparece o botão de comprar
+  // fotos que passam na tela "creando tu plan" (pasta img/)
+  RESULT_PHOTOS: ["resultado-1.png","resultado-2.png","resultado-3.png"],
+  RESULT_CAPTION: "Resultados individuales. Pueden variar de persona a persona."
+};
+
+/* ---------- Pixel + UTMs ---------- */
+if (CONFIG.PIXEL_ID) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', CONFIG.PIXEL_ID); fbq('track', 'PageView');
+}
+const track = (ev, data) => { try { window.fbq && fbq('track', ev, data || {}); } catch(e){} };
+function checkoutUrl(){
+  try { const u = new URL(CONFIG.CHECKOUT_URL); new URLSearchParams(location.search).forEach((v,k)=>u.searchParams.set(k,v)); return u.toString(); }
+  catch(e){ return CONFIG.CHECKOUT_URL; }
+}
+
+/* ---------- Estado ---------- */
+const A = {};
+const store = { get(){try{return JSON.parse(localStorage.getItem('k21')||'{}')}catch(e){return{}}}, set(){try{localStorage.setItem('k21',JSON.stringify(A))}catch(e){}} };
+Object.assign(A, store.get());
+const IMG = n => 'img/' + n;
+
+/* ---------- Ícones ---------- */
+const I = {
+  chev:'<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>',
+  arrow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
+  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>',
+  alert:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>',
+  info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>',
+  act:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>',
+  user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
+  flame:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>',
+  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>',
+  down:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>'
+};
+
+/* ---------- Foco (bifurcação) ---------- */
+const FOCUS = {
+  panza:    { short:'la panza',   label:'la panza inflamada', plan:'Desinflamar y reducir la panza',
+              diag:'La panza que no baja después de los 40 casi siempre viene de un metabolismo más lento y de inflamación acumulada. Los ejercicios comunes trabajan solo la capa de afuera.',
+              alert:'Tu metabolismo está guardando grasa en la zona abdominal. Sin el estímulo correcto, la panza es lo último en bajar.' },
+  flacidez: { short:'la flacidez', label:'la flacidez', plan:'Reafirmar brazos, glúteos y piernas',
+              diag:'Después de los 40 perdemos masa muscular cada año. Sin estímulo, los músculos profundos se "duermen" y la piel pierde firmeza: por eso aparece la flacidez.',
+              alert:'Tus músculos profundos están poco activos. Por eso la flacidez no mejora solo con dieta.' },
+  dolor:    { short:'el dolor', label:'los dolores de rodillas y espalda', plan:'Fortalecer sin impacto y aliviar el dolor',
+              diag:'Cuando los músculos alrededor de rodillas, cadera y espalda están débiles, las articulaciones cargan todo el peso. Por eso duele al moverte.',
+              alert:'Tus articulaciones están cargando el peso que tus músculos deberían sostener.' },
+  hormonas: { short:'la menopausia', label:'los síntomas de la menopausia', plan:'Recuperar energía, sueño y metabolismo',
+              diag:'Los bochornos y el cansancio son señales clásicas de la baja hormonal. Esa misma baja hace que el cuerpo guarde más grasa y pierda firmeza.',
+              alert:'La baja hormonal está frenando tu metabolismo y tu energía.' }
+};
+const focus = () => FOCUS[A.foco] || FOCUS.panza;
+const firstName = () => (A.nombre||'').trim().split(' ')[0];
+const bmi = () => (A.peso||70) / Math.pow((A.altura||160)/100, 2);
+
+/* =========================================================
+   ETAPAS
+   ========================================================= */
+const STEPS = [
+  { id:'edad', type:'age' },
+
+  { id:'i_grupo', type:'info', img:'women-group-new.webp', full:true,
+    title:'Hecho para mujeres <span class="tp">como tú</span>',
+    text:'Bambú 21 fue creado para mujeres que empiezan desde cero, sin gimnasio y con poco tiempo.' },
+
+  { id:'experiencia', type:'single', layout:'side', img:'woman-calisthenics-v2.webp',
+    title:'¿Ya has probado la <span class="tp">calistenia asiática?</span>', big:true,
+    sub:'No necesitas experiencia: la mayoría de nuestras alumnas empieza desde cero.',
+    options:['Sí','No'] },
+
+  { id:'i_cero', type:'info', img:'woman-couch-exercise.webp', full:true,
+    title:'Tranquila, la <span class="tp">Calistenia Asiática</span> es perfecta para quien <span class="tp">empieza desde cero</span>',
+    text:'Usas solo el peso de tu cuerpo, con movimientos lentos y controlados que activan los <strong>músculos profundos</strong> sin impacto en tus <strong>articulaciones</strong>.' },
+
+  { id:'objetivo', type:'single',
+    title:'¿Cuál es tu <span class="tp">objetivo principal?</span>',
+    options:['Bajar de peso','Reafirmar y tonificar','Moverme sin dolor','Tener más energía'] },
+
+  { id:'beneficios', type:'multi',
+    title:'¿Qué más esperas lograr con este plan?', sub:'Puedes elegir varias opciones',
+    options:[['⚡','Tener más energía'],['🌙','Dormir mejor'],['🧠','Reducir el estrés'],['🧍‍♀️','Mejorar la postura y la movilidad'],['🤸‍♀️','Ganar flexibilidad']] },
+
+  { id:'zonas', type:'multi', toggle:'Mejorar todo el cuerpo',
+    title:'¿Qué zonas te <span class="tp">gustaría mejorar?</span>', sub:'Selecciona todas las que apliquen',
+    options:[['chin.webp','Papada'],['arms.webp','Brazos flácidos'],['breasts.webp','Busto caído'],['belly.webp','Panza y cintura'],['knees.webp','Grasa en las rodillas'],['saddlebags.webp','Cartucheras'],['buttocks.webp','Glúteos flácidos'],['satisfied.webp','Parte interna del muslo']] },
+
+  { id:'i_minutos', type:'info', img:'woman-ok-asian.webp',
+    title:'Solo 10 minutos al día pueden <span class="tp">despertar tu metabolismo</span>',
+    text:'El método Bambú 21 activa los músculos profundos con movimientos suaves, sin el desgaste del gimnasio y sin forzar tus articulaciones.' },
+
+  { id:'cuerpo', type:'grid',
+    title:'¿Cómo describirías tu cuerpo hoy?',
+    options:[['slim.webp','Delgada'],['mid-sized.webp','Delgada con panza'],['heavier-side.webp','Con algunos kilos de más'],['overweight.webp','Con sobrepeso']] },
+
+  { id:'sintomas', type:'multi',
+    title:'¿Qué has sentido en tu cuerpo últimamente?', sub:'Selecciona todas las que apliquen',
+    options:[['🥵','Bochornos'],['😤','Irritabilidad'],['🫠','Flacidez'],['😴','Cansancio todo el día'],['🌙','Duermo mal'],['🦵','Dolores en el cuerpo'],['🎯','Panza que no baja aunque haga dieta'],['🎈','Panza inflamada'],['✨','Ninguno de estos']] },
+
+  { id:'foco', type:'single',
+    title:'¿Qué es lo que <span class="tp">más te molesta</span> hoy?', sub:'Elige solo una. Tu plan va a empezar por ella.',
+    options:[['panza','🎈','Mi panza: no baja y se inflama al final del día'],['flacidez','💪','La flacidez: brazos, glúteos y piel caída'],['hormonas','🌡️','La menopausia: bochornos, cansancio y mal sueño'],['dolor','🦵','Los dolores: rodillas, espalda y cuerpo']] },
+
+  { id:'foco_detalle', type:'single', dynamic:true },
+
+  { id:'meta_cuerpo', type:'single',
+    title:'¿Cuál es el cuerpo de tus sueños?', sub:'Con el cuerpo firme otra vez, ¿cuál quieres tener?',
+    options:[['curvy.webp','Con curvas'],['thin.webp','Delgado'],['satisfied.webp','En forma'],['bikini-body.webp','Tonificado'],['body-fine.webp','Estoy bien con mi cuerpo']] },
+
+  { id:'mejor_forma', type:'single', layout:'split', img:'woman-fitness-abs.webp',
+    title:'¿Hace cuánto estuviste en la mejor forma de tu vida?', subFn:()=>`¿${focus().short.charAt(0).toUpperCase()+focus().short.slice(1)} después de los 40? Es más común de lo que crees.`,
+    options:['Hace 1 a 2 años','Hace 3 a 5 años','Hace más de 5 años','Nunca'] },
+
+  { id:'articulaciones', type:'multi',
+    title:'¿Tienes dificultad con alguna de estas zonas?', sub:'Para reafirmar sin forzar tus articulaciones, marca lo que te molesta.',
+    options:[['back.webp','Espalda sensible'],['knee-pain.webp','Rodillas sensibles'],['hip.webp','Cadera sensible'],['bracos.webp','Hombros y brazos'],['knees-ankles.webp','Pantorrillas y tobillos'],['body-fine.webp','Ninguna de las anteriores']] },
+
+  { id:'comodidad', type:'single',
+    title:'¿Te sientes cómoda al hacer ejercicio?', sub:'Sé sincera: esto cambia la intensidad de tu plan.',
+    options:[['😔','Siento dolor o molestia'],['😐','Siento algo de dificultad'],['😊','Me siento cómoda']] },
+
+  { id:'i_cuidamos', type:'info', img:'woman-thumbsup-asian.webp',
+    title:'¡Nosotras <span class="tp">te cuidamos!</span>',
+    text:'El dolor no te va a detener. Adaptamos cada movimiento para proteger tus articulaciones, con ejercicios seguros, suaves y con opción sentada.' },
+
+  { id:'altura', type:'ruler', title:'¿Cuánto mides?', sub:'Con tu estatura y tu peso armamos tu plan.', unit:'cm', min:130, max:200, def:160 },
+  { id:'peso', type:'ruler', title:'¿Cuánto pesas hoy?', unit:'kg', min:40, max:160, def:72, bmi:true },
+  { id:'peso_meta', type:'ruler', title:'¿Cuál es tu peso ideal?', sub:'Piensa en el peso en el que tu cuerpo se sentía firme.', unit:'kg', min:40, max:160, def:62, goal:true },
+
+  { id:'dia', type:'single',
+    title:'¿Cómo describirías tu día normal?', sub:'Tus minutos de práctica se ajustan a tu rutina.',
+    options:[['sedentary.webp','Sedentaria','Paso la mayor parte del día sentada'],['moderate.webp','Actividad moderada','Hago pausas activas'],['active.webp','Activa todo el día','Estoy de pie todo el día']] },
+
+  { id:'energia', type:'single',
+    title:'¿Cómo está tu energía durante el día?', sub:'La baja hormonal suele afectar la energía. ¿Cómo está la tuya?',
+    options:[['🪫','Baja, me siento cansada todo el día'],['😮‍💨','Me baja después de comer'],['🍽️','Me falta antes de las comidas'],['⚡','Alta y estable']] },
+
+  { id:'agua', type:'single', img:'woman-drinking-water.webp',
+    title:'¿Cuánta agua tomas al día?', sub:'Esto entra en tu guía de alimentación.',
+    options:[['☕','Solo café, té o refresco'],['💧','Unos 2 vasos (0.5 L)'],['💧','De 2 a 6 vasos (0.5–1.5 L)'],['🌊','Más de 6 vasos']] },
+
+  { id:'sueno', type:'single', img:'woman-sleeping.webp',
+    title:'¿Cuántas horas sueles dormir?', sub:'El sueño afecta directamente tu metabolismo y tus hormonas.',
+    options:[['😵','Menos de 5 horas'],['🥱','5 a 6 horas'],['😌','7 a 8 horas'],['😴','Más de 8 horas']] },
+
+  { id:'alimentacion', type:'single',
+    title:'¿Cuáles son tus preferencias de comida?', sub:'Tu guía de alimentación se arma con esto.',
+    options:[['no-restrictions.webp','Como de todo','Abierta a todos los alimentos'],['vegetarian.webp','Soy vegetariana','Verduras y granos, sin carne'],['vegan.webp','Soy vegana','Solo alimentos de origen vegetal'],['gluten-free.webp','Sin gluten','Excluir granos con gluten'],['lactose-free.webp','Sin lactosa','Excluir lácteos']] },
+
+  { id:'i_motiva', type:'info', img:'woman-motivation.webp', full:true,
+    titleFn:()=>`¡Vamos a devolverle la firmeza a tu cuerpo!`,
+    textFn:()=>`Ya sabemos qué está detrás de ${focus().label}, y tu plan fue hecho para eso. ¿No estás segura de lograrlo? Estamos listas para apoyarte.` },
+
+  { id:'proyeccion', type:'projection' },
+
+  { id:'minutos', type:'single',
+    title:'¿Cuánto tiempo al día puedes dedicarte?', sub:'Hasta en los días más ocupados.',
+    options:[['⏱️','7 minutos'],['⏰','10 a 15 minutos'],['🕐','20 minutos o más']] },
+
+  { id:'motivo', type:'single',
+    titleFn:()=>`¿Cuál es tu principal motivo para transformar tu cuerpo?`, subFn:()=>`Además de ${focus().short}, ¿qué más te mueve?`,
+    options:['Sentirme segura con mi cuerpo','Tener más salud y energía','Que la ropa me quede bien','Volver a reconocerme en el espejo','Otro'] },
+
+  { id:'nombre', type:'input', title:'¿Cómo te llamas?', sub:'Para personalizar tu plan.', placeholder:'Tu nombre' },
+
+  { id:'loading', type:'loading' },
+  { id:'perfil', type:'profile' },
+  { id:'comparacion', type:'compare' },
+  ...(vslOn()?[{ id:'vsl', type:'vsl' }]:[]),
+  { id:'oferta', type:'offer' }
+];
+function vslOn(){ return CONFIG.SHOW_VSL && new URLSearchParams(location.search).get('vsl')!=='0'; }
+
+/* =========================================================
+   MOTOR
+   ========================================================= */
+const app=document.getElementById('app'), cta=document.getElementById('cta'), nextBtn=document.getElementById('next'), backBtn=document.getElementById('back'), bar=document.getElementById('bar'), prog=document.getElementById('prog');
+let idx=0, hist=[], timers=[];
+const QCOUNT = STEPS.findIndex(s=>s.type==='loading');
+
+function opt(o){ // 'txt' | [icon,txt] | [icon,txt,desc] (com imagem) | [value,icon,txt] (foco)
+  if (typeof o==='string') return {v:o,t:o};
+  if (o.length===3 && /\.(webp|jpg|png)$/.test(o[0])) return {v:o[1],icon:o[0],t:o[1],d:o[2]};
+  if (o.length===3) return {v:o[0],icon:o[1],t:o[2]};
+  return {v:o[1],icon:o[0],t:o[1]};
+}
+const isImg = s => /\.(webp|jpg|png)$/.test(s||'');
+function lead(o,multi){
+  if(!o.icon) return '';
+  if(isImg(o.icon)) return `<div class="th"><img src="${IMG(o.icon)}" alt=""></div>`;
+  return multi ? `<div class="ic">${o.icon}</div>` : `<span class="emo">${o.icon}</span>`;
+}
+function ripple(el,e){
+  const r=el.getBoundingClientRect(), d=Math.max(r.width,r.height), s=document.createElement('span');
+  s.className='rip'; s.style.width=s.style.height=d+'px';
+  s.style.left=((e.clientX||r.left+r.width/2)-r.left-d/2)+'px'; s.style.top=((e.clientY||r.top+r.height/2)-r.top-d/2)+'px';
+  el.appendChild(s); setTimeout(()=>s.remove(),600);
+}
+document.addEventListener('pointerdown',e=>{ const b=e.target.closest('.opt,.gcard,.agebtn,.btn'); if(b) ripple(b,e); });
+
+function showCta(label,enabled=true,green=false){ cta.hidden=false; nextBtn.textContent=label; nextBtn.disabled=!enabled; nextBtn.classList.toggle('green',green); }
+function hideCta(){ cta.hidden=true; }
+const T = (s,k) => s[k+'Fn'] ? s[k+'Fn']() : s[k];
+
+function dynamicStep(s){
+  if(s.id!=='foco_detalle') return s;
+  const m={
+    panza:{title:'¿Cuándo se <span class="tp">inflama más</span> tu panza?',options:[['🍽️','Después de comer'],['🌆','Al final del día'],['📅','Todo el día'],['🌡️','Desde la menopausia']]},
+    flacidez:{title:'¿Dónde te molesta <span class="tp">más la flacidez?</span>',options:[['bracos.webp','Brazos (el famoso "adiós")'],['bunda.webp','Glúteos'],['pernas.webp','Piernas'],['barriga.webp','Panza y cintura'],['peito.webp','Busto'],['costas.webp','Espalda']]},
+    dolor:{title:'¿Dónde sientes <span class="tp">más dolor?</span>',options:[['knee-pain.webp','Rodillas'],['back.webp','Parte baja de la espalda'],['hip.webp','Cadera'],['costas.webp','Cuello y hombros']]},
+    hormonas:{title:'¿Qué síntoma te <span class="tp">afecta más?</span>',options:[['🥵','Bochornos'],['😴','Cansancio'],['🌙','Insomnio'],['⚖️','Subir de peso sin razón']]}
+  }[A.foco||'panza'];
+  return {...s,...m};
+}
+
+function render(){
+  timers.forEach(clearInterval); timers=[]; app.querySelectorAll('video').forEach(v=>{try{v.pause()}catch(e){}});
+  const s=dynamicStep(STEPS[idx]);
+  const pct = idx>=QCOUNT ? 100 : Math.round(idx/QCOUNT*100);
+  bar.style.width=pct+'%'; prog.style.display = ['offer','vsl'].includes(s.type)?'none':'';
+  backBtn.style.visibility=(idx>0 && idx<QCOUNT)?'visible':'hidden';
+  window.scrollTo(0,0);
+  const R={age,single,multi,grid,info,ruler,input,projection,loading,profile,compare,vsl,offer}[s.type];
+  app.innerHTML=R(s);
+  if(R.after) R.after(s);
+  track('ViewContent',{content_name:s.id});
+}
+function go(){ hist.push(idx); idx=Math.min(idx+1,STEPS.length-1); store.set(); render(); }
+backBtn.onclick=()=>{ if(hist.length){ idx=hist.pop(); render(); } };
+function pick(el,id,v){ A[id]=v; el.classList.add('sel'); app.querySelectorAll('[data-v]').forEach(b=>b.style.pointerEvents='none'); setTimeout(go,320); }
+function bindSingle(id){ app.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>pick(b,id,b.dataset.v)); }
+function head(s,cls='q'){ const sub=T(s,'sub'); return `<h1 class="${cls}">${T(s,'title')}</h1>${sub?`<p class="sub">${sub}</p>`:'<div style="height:20px"></div>'}`; }
+
+/* ---- 1. idade ---- */
+function age(s){
+  hideCta();
+  setTimeout(()=>bindSingle(s.id));
+  return `<div class="hero1"><div class="wrap">
+    <div class="ttl">
+      <h1 class="big">Programa de <span class="tp">Calistenia Asiática</span> para Mujeres 40+</h1>
+      <p class="tag">TEST DE 1 MINUTO</p>
+      <p class="ask">¿Cuántos años tienes?</p>
+    </div>
+    <div class="stage">
+      <div class="model"><img src="${IMG('woman-calisthenics-v2.webp')}" alt="Mujer practicando calistenia asiática" fetchpriority="high"></div>
+      <div class="agebtns">
+        ${['40 – 44 años','45 – 54 años','55 – 64 años','65+ años'].map(v=>`<button class="agebtn" data-v="${v}"><span>${v}</span>${I.arrow}</button>`).join('')}
+      </div>
+    </div>
+    <div class="pinknote">Haz este test y recibe un plan específico para tu edad y tu objetivo. Al final, recibe tu diagnóstico gratis.</div>
+    <p class="legal">🔒 Tus respuestas son privadas y protegidas. Usamos tus datos solo para armar tu plan.</p>
+    <p class="legal">Al elegir tu edad y continuar, aceptas nuestros <a href="${CONFIG.TERMS_URL}">Términos de Servicio</a> y nuestro <a href="${CONFIG.PRIVACY_URL}">Aviso de Privacidad</a>.</p>
+  </div></div>`;
+}
+
+/* ---- escolha única ---- */
+function single(s){
+  hideCta();
+  setTimeout(()=>bindSingle(s.id));
+  const items = s.options.map(o=>{ const p=opt(o); const im=isImg(p.icon);
+    return `<button class="opt ${im?'img':''} ${A[s.id]===p.v?'sel':''}" data-v="${p.v}">${lead(p)}<div class="tx"><b>${p.t}</b>${p.d?`<small>${p.d}</small>`:''}</div>${(!p.icon||s.layout)?I.chev:''}</button>`; }).join('');
+  if (s.layout==='side') return `<div class="screen nocta" style="overflow:hidden"><div class="wrap" style="text-align:center;position:relative;z-index:10;padding:0 8px">${head(s,'mid')}</div>
+     <div class="side"><div class="model"><img src="${IMG(s.img)}" alt=""></div><div class="opts">${items}</div></div></div>`;
+  if (s.layout==='split') return `<div class="screen nocta" style="overflow:hidden"><div class="wrap">${head(s)}</div>
+     <div class="split"><div class="opts">${items}</div><img src="${IMG(s.img)}" alt=""></div></div>`;
+  return `<div class="screen nocta"><div class="wrap">${head(s)}${s.img?`<img class="qpic" src="${IMG(s.img)}" alt="">`:''}<div class="opts">${items}</div></div></div>`;
+}
+
+/* ---- grid 2x2 ---- */
+function grid(s){
+  hideCta(); setTimeout(()=>bindSingle(s.id));
+  return `<div class="screen nocta"><div class="wrap"><h1 class="q" style="margin-bottom:24px">${T(s,'title')}</h1>
+   <div class="grid2">${s.options.map(o=>{const p=opt(o);return `<button class="gcard ${A[s.id]===p.v?'sel':''}" data-v="${p.v}"><div class="ph"><img src="${IMG(p.icon)}" alt=""></div><span>${p.t}</span></button>`}).join('')}</div></div></div>`;
+}
+
+/* ---- múltipla escolha ---- */
+function multi(s){
+  const sel=new Set(A[s.id]||[]);
+  const none=/^(Ninguno de estos|Ninguna de las anteriores)$/;
+  showCta('Siguiente paso', sel.size>0);
+  setTimeout(()=>{
+    const all=[...app.querySelectorAll('.opt')], tg=app.querySelector('.toggle');
+    const sync=()=>{ all.forEach(o=>o.classList.toggle('sel',sel.has(o.dataset.v))); A[s.id]=[...sel]; nextBtn.disabled=sel.size===0;
+      if(tg) tg.classList.toggle('on', all.every(o=>sel.has(o.dataset.v))); };
+    all.forEach(b=>b.onclick=()=>{ const v=b.dataset.v;
+      if(none.test(v)){ const had=sel.has(v); sel.clear(); if(!had) sel.add(v); }
+      else { [...sel].forEach(x=>none.test(x)&&sel.delete(x)); sel.has(v)?sel.delete(v):sel.add(v); }
+      sync(); });
+    if(tg) tg.onclick=()=>{ const on=!tg.classList.contains('on'); sel.clear(); if(on) all.forEach(o=>sel.add(o.dataset.v)); sync(); };
+    sync(); nextBtn.onclick=go;
+  });
+  return `<div class="screen"><div class="wrap">${head(s)}
+    ${s.toggle?`<div class="toggle"><div class="sw"></div><span>${s.toggle}</span></div>`:''}
+    <div class="opts">${s.options.map(o=>{const p=opt(o);const im=isImg(p.icon);return `<button class="opt ${im?'img':''}" data-v="${p.v}">${lead(p,true)}<div class="tx"><b>${p.t}</b></div><div class="box">${I.check}</div></button>`}).join('')}</div></div></div>`;
+}
+
+/* ---- tela informativa ---- */
+function info(s){
+  showCta('Continuar'); nextBtn.onclick=go;
+  const txt=T(s,'text');
+  return `<div class="screen"><div class="wrap info">
+    <img class="pic ${s.full?'full':''}" src="${IMG(s.img)}" alt="">
+    <h1 class="${s.full?'xl':''}">${T(s,'title')}</h1>${txt?`<p class="lead">${txt}</p>`:''}</div></div>`;
+}
+
+/* ---- régua arrastável ---- */
+function ruler(s){
+  let v = A[s.id] ?? (s.goal ? Math.max(s.min, Math.round((A.peso||s.def)*0.88)) : s.def);
+  A[s.id]=v; showCta('Siguiente paso'); nextBtn.onclick=go;
+  const STEP=10; // px por unidade
+  ruler.after = () => {
+    const el=app.querySelector('.ruler'), tr=el.querySelector('.track'), out=app.querySelector('.val b');
+    const W=()=>el.clientWidth;
+    const pos=val=>W()/2 - (val-s.min)*STEP - STEP/2;
+    let x=pos(v), dragging=false, sx=0, sxv=0, last=0, vel=0, raf;
+    const set=(nx,snap)=>{ const minX=pos(s.max), maxX=pos(s.min); x=Math.max(minX,Math.min(maxX,nx));
+      const nv=Math.round(s.min+(W()/2-STEP/2-x)/STEP); if(nv!==v){ v=nv; A[s.id]=v; out.textContent=v; extra(); if(navigator.vibrate) try{navigator.vibrate(4)}catch(e){} }
+      if(snap) x=pos(v); tr.style.transform=`translateX(${x}px)`; };
+    tr.style.transition='none'; set(x,true);
+    el.addEventListener('pointerdown',e=>{ dragging=true; sx=e.clientX; sxv=x; last=e.clientX; vel=0; cancelAnimationFrame(raf); el.setPointerCapture(e.pointerId); tr.style.transition='none'; });
+    el.addEventListener('pointermove',e=>{ if(!dragging) return; vel=e.clientX-last; last=e.clientX; set(sxv+(e.clientX-sx)); });
+    const end=()=>{ if(!dragging) return; dragging=false; const glide=()=>{ vel*=0.92; if(Math.abs(vel)>0.5){ set(x+vel); raf=requestAnimationFrame(glide); } else { tr.style.transition='transform .2s ease-out'; set(x,true); } }; glide(); };
+    el.addEventListener('pointerup',end); el.addEventListener('pointercancel',end);
+    el.addEventListener('wheel',e=>{ e.preventDefault(); tr.style.transition='transform .1s'; set(x-(e.deltaY||e.deltaX)/4,true); },{passive:false});
+    window.addEventListener('resize',()=>set(pos(v),true),{once:true});
+    extra();
+  };
+  function extra(){
+    const el=app.querySelector('#extra'); if(!el) return;
+    if(s.bmi){ const b=bmi(); const [c,bg,bd,t,m]= b<18.5?['#1d4ed8','#eff6ff','#bfdbfe','bajo peso','Tu plan va a fortalecer tu cuerpo de forma segura.']: b<25?['#15803d','#f0fdf4','#bbf7d0','normal','Tu plan se va a enfocar en reafirmar y tonificar.']: b<30?['#c2410c','#fff7ed','#fed7aa','sobrepeso','Tu plan va a reafirmar tu cuerpo mientras bajas de peso.']:['#b91c1c','#fef2f2','#fecaca','obesidad','Tu plan empieza suave, cuidando tus articulaciones.'];
+      el.innerHTML=`<div class="bmi" style="background:${bg};border:1px solid ${bd};color:${c}">${I.info}<span><b>Tu IMC es ${b.toFixed(1)}, que se considera ${t}.</b><br><span style="color:var(--fg)">${m}</span></span></div>`; }
+    if(s.goal){ const d=(A.peso||0)-v;
+      el.innerHTML = d>0 ? `<div class="bmi" style="background:var(--p10);border:1px solid var(--p20)"><span style="font-size:18px">🎯</span><span>Tu meta: <b>bajar ${d} kg</b>. Un ritmo saludable y sostenible es de 0.5 a 1 kg por semana.</span></div>`
+                         : `<div class="bmi" style="background:#f0fdf4;border:1px solid #bbf7d0"><span style="font-size:18px">💪</span><span>¡Perfecto! Tu plan se va a enfocar en <b>reafirmar y tonificar</b>.</span></div>`; }
+  }
+  const ticks=[]; for(let n=s.min;n<=s.max;n++) ticks.push(`<div class="tk ${n%10===0?'m':''}"><i></i>${n%10===0?`<em>${n}</em>`:''}</div>`);
+  return `<div class="screen"><div class="wrap">${head(s)}
+    <div class="units"><span class="on">${s.unit}</span><span>${s.unit==='cm'?'pulg':'lb'}</span></div>
+    <div class="val"><b>${v}</b><span>${s.unit}</span></div>
+    <div class="ruler"><div class="base"></div><div class="needle"></div><div class="track">${ticks.join('')}</div></div>
+    <p class="hint">Desliza para ajustar</p><div id="extra"></div></div></div>`;
+}
+
+/* ---- nome ---- */
+function input(s){
+  showCta('Ver mi plan', !!(A[s.id]||'').trim());
+  setTimeout(()=>{ const i=app.querySelector('input'); i.value=A[s.id]||''; setTimeout(()=>i.focus(),350);
+    i.oninput=()=>{ A[s.id]=i.value; nextBtn.disabled=!i.value.trim(); };
+    i.onkeydown=e=>{ if(e.key==='Enter'&&i.value.trim()) go(); }; nextBtn.onclick=go; });
+  return `<div class="screen"><div class="wrap">${head(s)}<input class="txt" maxlength="40" placeholder="${s.placeholder}" autocomplete="given-name" enterkeyhint="go"></div></div>`;
+}
+
+/* ---- projeção (gráfico com/sem) ---- */
+function projection(s){
+  showCta('Continuar'); nextBtn.onclick=go;
+  return `<div class="screen"><div class="wrap">
+    <h1 class="q" style="margin-bottom:8px">Así cambia tu vida sin <span class="tp">${focus().short}</span></h1>
+    <p class="lead" style="font-weight:500;margin-bottom:32px">Según tus respuestas, las mujeres de ${A.edad||'tu edad'} con tu perfil están entre las que tienen <strong>más posibilidades</strong> de lograr su objetivo.</p>
+    <div class="chart">
+      <svg viewBox="0 0 340 200" fill="none">
+        <defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22c55e" stop-opacity=".25"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></linearGradient></defs>
+        <g stroke="#e5e7eb" stroke-dasharray="4 4"><line x1="20" y1="40" x2="330" y2="40"/><line x1="20" y1="90" x2="330" y2="90"/><line x1="20" y1="140" x2="330" y2="140"/></g>
+        <line x1="20" y1="180" x2="330" y2="180" stroke="#d1d5db"/>
+        <path d="M30 120 C 110 120, 170 70, 320 30 L320 180 L30 180Z" fill="url(#gg)" class="fade"/>
+        <path class="draw" d="M30 120 C 110 120, 170 70, 320 30" stroke="#22c55e" stroke-width="4" stroke-linecap="round"/>
+        <path class="draw" d="M30 120 C 110 125, 200 150, 320 165" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="30" cy="120" r="7" fill="#fff" stroke="#262b35" stroke-width="3"/>
+        <text x="30" y="196" font-size="11" fill="#6b7280" text-anchor="middle" font-family="Poppins">Hoy</text>
+        <text x="175" y="196" font-size="11" fill="#6b7280" text-anchor="middle" font-family="Poppins">Semana 2</text>
+        <text x="320" y="196" font-size="11" fill="#6b7280" text-anchor="end" font-family="Poppins">Día 21</text>
+      </svg>
+      <div class="lb w" style="left:6px;top:28%">Tú</div>
+      <div class="lb g" style="right:0;top:-2%">Con Bambú 21</div>
+      <div class="lb r" style="right:0;top:62%">Sin cambios</div>
+    </div>
+    <p class="fine">Gráfico ilustrativo. Los resultados varían según cada persona y su constancia.</p></div></div>`;
+}
+
+/* ---- loading ---- */
+function loading(s){
+  hideCta();
+  const msgs=[`Analizando tu edad y tu cuerpo…`,`Mapeando los músculos profundos…`,`Adaptando los movimientos a tus articulaciones…`,`Priorizando ${focus().label}…`,`Ajustando tu guía de alimentación…`,`Armando tu calendario de 21 días…`];
+  const pics=CONFIG.RESULT_PHOTOS;
+  setTimeout(()=>{
+    let p=0, cur=0; const b=app.querySelector('.lbar i'), t=app.querySelector('.lpct'), m=app.querySelector('.lmsg'), sl=[...app.querySelectorAll('.sl')], dt=[...app.querySelectorAll('.dots i')];
+    const show=n=>{ sl.forEach((e,i)=>{ e.classList.toggle('out',i===cur&&n!==cur); e.classList.toggle('on',i===n); }); dt.forEach((d,i)=>d.classList.toggle('on',i===n)); setTimeout(()=>sl[cur]&&sl[cur].classList.remove('out'),650); cur=n; };
+    if(sl.length>1) timers.push(setInterval(()=>{ const n=(cur+1)%sl.length; show(n); },2200));
+    const it=setInterval(()=>{ p=Math.min(100,p+1); b.style.width=p+'%'; t.textContent=p+' %';
+      m.textContent=msgs[Math.min(msgs.length-1,Math.floor(p/(100/msgs.length)))];
+      if(p>=100){ clearInterval(it); setTimeout(go,600); } }, 75);
+    timers.push(it);
+  });
+  return `<div class="screen nocta"><div class="wrap" style="text-align:center">
+    <h1 class="q" style="margin-bottom:24px">${firstName()?firstName()+', estamos':'Espera, estamos'} creando tu plan personalizado</h1>
+    <div class="lbar"><i></i></div><p class="lpct">0 %</p><p class="lmsg">${msgs[0]}</p>
+    <div class="car"><div class="vp">${pics.map((n,i)=>`<div class="sl ${i===0?'on':''}"><img src="${IMG(n)}" alt=""><span class="ba a">ANTES</span><span class="ba d">DESPUÉS</span></div>`).join('')}</div>
+    <div class="dots">${pics.map((n,i)=>`<i class="${i===0?'on':''}"></i>`).join('')}</div></div>
+    <p class="fine" style="margin-top:10px">${CONFIG.RESULT_CAPTION}</p></div></div>`;
+}
+
+/* ---- perfil / diagnóstico ---- */
+function profile(s){
+  track('Lead');
+  showCta('Continuar',true); nextBtn.onclick=go;
+  const b=bmi(), pos=Math.min(97,Math.max(3,(b-15)/(40-15)*100));
+  const cat = b<18.5?0:b<25?1:b<30?2:3;
+  const estilo = /sentada/i.test(A.dia||'')?'Sedentario':/activa/i.test(A.dia||'')?'Activo':'Moderado';
+  const nivel = /dolor/i.test(A.comodidad||'')?'Principiante (adaptado)':'Principiante';
+  return `<div class="screen" style="padding-top:12px"><div class="wrap">
+    <h1 class="q" style="font-size:18px;margin-bottom:10px">${firstName()?firstName()+', tu':'Tu'} perfil está listo</h1>
+    <div class="diag"><span class="tp" style="font-weight:700">Diagnóstico:</span> ${focus().diag}</div>
+    <div class="card">
+      <p style="font-size:14px;font-weight:500;margin-bottom:14px">Índice de Masa Corporal (IMC)</p>
+      <div class="gauge-top"><span class="pin" style="left:${pos}%">Tú - ${b.toFixed(1)}</span></div>
+      <div class="gscale"><span>15</span><span>18,5</span><span>25</span><span>30</span><span>40</span></div>
+      <div class="gbar"><span class="dot" style="left:${pos}%"></span></div>
+      <div class="glab">${['BAJO PESO','NORMAL','SOBREPESO','OBESIDAD'].map((t,i)=>`<span class="${i===cat?'on':''}">${t}</span>`).join('')}</div>
+    </div>
+    <div class="alert">${I.alert}<div><b>Alerta:</b><p>${focus().alert}</p></div></div>
+    <div class="card rows">
+      <div>${I.act}<div><small>Estilo de vida</small><b>${estilo}</b></div></div>
+      <div>${I.user}<div><small>Nivel de condición física</small><b>${nivel}</b></div></div>
+      <div>${I.flame}<div><small>Enfoque del plan</small><b>${focus().plan}</b></div></div>
+      <div>${I.clock}<div><small>Tiempo diario</small><b>${A.minutos||'10 minutos'}</b></div></div>
+    </div></div></div>`;
+}
+
+/* ---- antes x meta: a foto muda conforme o IMC ---- */
+const bodyFor=b=> b<21?'magra.webp': b<25?'em-forma.webp': b<28?'acima-do-peso.webp': b<32?'sobrepeso.webp':'obesa.webp';
+const bodyNow=()=>bodyFor(bmi());
+const bodyGoal=()=>{ const g=(A.peso_meta||60)/Math.pow((A.altura||160)/100,2); return g<21?'magra.webp':'em-forma.webp'; };
+function compare(s){
+  showCta('Continuar',true); nextBtn.onclick=go;
+  const diff=Math.max(0,(A.peso||0)-(A.peso_meta||0));
+  const fat = c => c<18.5?'Baja':c<25?'Normal':'Por encima de lo normal';
+  return `<div class="screen"><div class="wrap">
+    <h1 class="q" style="margin-bottom:16px">Tu plan contra ${focus().short} está <span class="tp">casi listo</span></h1>
+    <div class="card" style="padding:16px;margin-bottom:24px">
+      <div class="cmp-h"><span>Ahora</span><div style="width:64px"></div><span>Tu objetivo</span></div>
+      <div class="cmp"><div><img src="${IMG(bodyNow())}" alt=""></div><div class="arrows"><i>›</i><i>›</i><i>›</i></div><div><img src="${IMG(bodyGoal())}" alt=""></div></div>
+      <div class="stats">
+        <div><div><small>Peso actual</small><b class="lg">${A.peso||'-'} kg</b></div><div><small>Grasa corporal</small><b>${fat(bmi())}</b></div><div><small>Nivel de calistenia</small><b>Principiante</b><div class="lvl"><i class="on"></i><i></i><i></i></div></div></div>
+        <div><div><small>Peso deseado</small><b class="lg tp">${A.peso_meta||'-'} kg</b></div><div><small>Grasa corporal</small><b>Normal</b></div><div><small>Nivel de calistenia</small><b>Avanzado</b><div class="lvl"><i class="on"></i><i class="on"></i><i class="on"></i></div></div></div>
+      </div>
+    </div>
+    <div class="promise"><b class="tp">Tu enfoque:</b> ${focus().plan}, en ${A.minutos||'10 minutos'} al día.${diff>0?` Con constancia, puedes empezar a bajar hasta <b>${Math.min(diff,3)} kg</b> en los primeros 21 días.`:''}</div>
+    <p class="fine">Imágenes ilustrativas. Los resultados varían según cada persona.</p></div></div>`;
+}
+
+/* ---- vsl ---- */
+function vsl(s){
+  hideCta();
+  setTimeout(()=>{
+    const box=app.querySelector('.vbox'), v=box.querySelector('video'), um=box.querySelector('.unmute'), bar=box.querySelector('.vbar i'), buy=app.querySelector('.vbuy');
+    let shown=false, sent=false;
+    const reveal=(scroll)=>{ if(shown) return; shown=true; buy.hidden=false; A.vsl_visto=true; store.set(); (window.fbq&&fbq('trackCustom','VSLButton'));
+      buy.querySelectorAll('.buy').forEach(a=>{ a.href=checkoutUrl(); a.onclick=()=>track('AddToCart'); });
+      if(scroll) setTimeout(()=>buy.scrollIntoView({behavior:'smooth',block:'center'}),150); };
+    v.muted=true; v.play().catch(()=>{});
+    um.onclick=e=>{ e.stopPropagation(); v.currentTime=0; v.muted=false; v.play().catch(()=>{}); um.remove(); if(!sent){sent=true; (window.fbq&&fbq('trackCustom','VSLPlay'));} };
+    v.onclick=()=>{ if(um.isConnected) return um.click(); if(v.paused){v.play();box.classList.remove('is-paused');} else {v.pause();box.classList.add('is-paused');} };
+    v.ontimeupdate=()=>{ if(v.duration) bar.style.width=(v.currentTime/v.duration*100)+'%'; if(!um.isConnected && v.currentTime>=CONFIG.VSL_BUTTON_AT) reveal(true); };
+    v.onended=()=>{ reveal(true); box.classList.add('is-paused'); };
+    buy.querySelector('.more').onclick=go;
+    if(A.vsl_visto) reveal(false);
+  });
+  const nm=firstName();
+  return `<div class="screen nocta vslp"><div class="wrap">
+    <h1 class="q">${nm?nm+', mira':'Mira'} este video <span class="tp">antes de ver tu plan</span></h1>
+    <p class="sub" style="margin-bottom:0">Te explico en 5 minutos cómo funciona tu reto de 21 días.</p>
+    <div class="vbox"><video playsinline webkit-playsinline preload="auto" poster="${CONFIG.VSL_POSTER}" src="${CONFIG.VSL_URL}"></video>
+      <button class="unmute">🔊 Tu video ya comenzó<small>Toca aquí para escuchar</small></button>
+      <div class="paused">▶</div><div class="vbar"><i></i></div></div>
+    <div class="vbuy" hidden>
+      <p class="pr"><s>${CONFIG.OLD_PRICE} ${CONFIG.CURRENCY}</s> <b>${CONFIG.PRICE} ${CONFIG.CURRENCY}</b> · pago único</p>
+      <a class="btn green btn-pulse buy" href="#">Quiero empezar mi reto ahora</a>
+      <p class="safe">🔒 Pago seguro · Garantía de ${CONFIG.GUARANTEE_DAYS} días</p>
+      <button class="more">Ver todo lo que incluye mi plan</button>
+    </div>
+  </div></div>`;
+}
+
+/* ---- oferta ---- */
+function offer(s){
+  track('ViewContent',{content_name:'oferta'}); hideCta();
+  let secs=CONFIG.OFFER_MINUTES*60;
+  const fmt=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+  setTimeout(()=>{ const el=app.querySelector('.timer b'); timers.push(setInterval(()=>{ secs=Math.max(0,secs-1); el.textContent=fmt(secs); },1000));
+    app.querySelectorAll('.buy').forEach(a=>{ a.href=checkoutUrl(); a.onclick=()=>track('AddToCart'); });
+    const box=app.querySelector('.vbox'); if(box){ const v=box.querySelector('video'), um=box.querySelector('.unmute'), bar=box.querySelector('.vbar i');
+      if(!A.vsl_visto){ v.muted=true; v.play().catch(()=>{}); }
+      um.onclick=e=>{ e.stopPropagation(); v.currentTime=0; v.muted=false; v.play().catch(()=>{}); um.remove(); };
+      v.onclick=()=>{ if(um.isConnected) return um.click(); if(v.paused){v.play();box.classList.remove('is-paused');} else {v.pause();box.classList.add('is-paused');} };
+      v.ontimeupdate=()=>{ if(v.duration) bar.style.width=(v.currentTime/v.duration*100)+'%'; };
+      v.onended=()=>box.classList.add('is-paused'); } });
+  const art=(A.articulaciones||[]).filter(x=>!/Ninguna/.test(x)).map(x=>x.replace(/ sensibles?/,'').toLowerCase());
+  const buy=`<a class="btn green btn-pulse buy" href="#">Quiero mi plan de 21 días ${I.arrow.replace('<svg','<svg style="width:20px;height:20px"')}</a>`;
+  return `<div class="timer">Tu descuento está reservado por<b>${fmt(secs)}</b></div>
+   <div class="screen nocta offer"><div class="wrap">
+    <h1>${firstName()?firstName()+', tu':'Tu'} plan <span class="tp">Bambú 21</span> está listo</h1>
+    <p class="sub" style="margin-bottom:0">Calistenia Asiática para ${focus().plan.toLowerCase()}, en casa, sin equipo y en ${A.minutos||'10 minutos'} al día.</p>
+    ${vslOn()?`<div class="vbox" style="margin-bottom:16px"><video playsinline webkit-playsinline preload="metadata" poster="${CONFIG.VSL_POSTER}" src="${CONFIG.VSL_URL}"></video>
+      <button class="unmute">${A.vsl_visto?'▶ Ver el video otra vez':'🔊 Mira el video'}<small>Toca aquí para escuchar</small></button>
+      <div class="paused">▶</div><div class="vbar"><i></i></div></div>`:`<img class="heroimg" src="${IMG('woman-confident.jpg')}" alt="">`}
+    <div class="card" style="padding:16px"><p style="font-weight:700;margin-bottom:4px">Lo que recibes hoy:</p><ul class="ul">
+      <li>${I.check}<span><b>Reto de 21 días</b> con videos guiados paso a paso</span></li>
+      <li>${I.check}<span>Rutinas de ${A.minutos||'10 minutos'}, sin saltos y con opción sentada</span></li>
+      <li>${I.check}<span>Movimientos adaptados ${art.length?'para '+art.join(', '):'a tus articulaciones'}</span></li>
+      <li>${I.check}<span>Guía de alimentación ${A.alimentacion&&!/todo/i.test(A.alimentacion)?A.alimentacion.replace('Soy ','').toLowerCase():'antiinflamatoria'} con recetas mexicanas</span></li>
+      <li>${I.check}<span><b>Bono:</b> rutina de 5 minutos para dormir mejor</span></li>
+      <li>${I.check}<span><b>Bono:</b> calendario imprimible para marcar tu avance</span></li>
+    </ul></div>
+    <div class="price"><span class="tag">OFERTA DE HOY</span>
+      <s>${CONFIG.OLD_PRICE} ${CONFIG.CURRENCY}</s>
+      <div class="now">${CONFIG.PRICE}<small> ${CONFIG.CURRENCY}</small></div>
+      <p class="pm">Pago único · Acceso inmediato · Tarjeta u OXXO</p>${buy}</div>
+    <div class="guar"><div class="seal"><b>${CONFIG.GUARANTEE_DAYS}</b>DÍAS</div><p><b>Garantía total.</b> Si en ${CONFIG.GUARANTEE_DAYS} días no te gusta, te devolvemos el 100% de tu dinero, sin preguntas.</p></div>
+    <div class="faq"><h2>Preguntas frecuentes</h2>
+      ${[['¿Sirve si nunca he hecho ejercicio?','Sí. El plan empieza en nivel principiante, con movimientos suaves y explicados paso a paso.'],
+         ['¿Y si tengo dolor de rodillas o espalda?','Los ejercicios son sin impacto y tienen variantes sentada o en el piso. Si tienes alguna condición médica, consulta a tu médico antes de empezar.'],
+         ['¿Necesito equipo?','No. Solo tu cuerpo y un espacio del tamaño de un tapete.'],
+         ['¿Cómo recibo el acceso?','Inmediatamente después del pago, en tu correo electrónico.']]
+        .map(([q,a])=>`<details><summary>${q}${I.down}</summary><p>${a}</p></details>`).join('')}
+    </div>
+    <div style="margin-top:24px">${buy}</div>
+    <p class="fine">Los resultados varían de persona a persona y dependen de tu constancia. Este programa no sustituye la orientación médica.</p>
+  </div></div>`;
+}
+
+/* pré-carrega todas as imagens para as telas abrirem sem piscar */
+const preload=()=>{ const set=new Set(["acima-do-peso.webp","em-forma.webp","woman-confident.jpg","woman-living-room.webp","woman-motivation.webp","woman-ok-asian.webp","arms.webp","buttocks.webp","back.webp","knees-ankles.webp","hip.webp","belly.webp","satisfied.webp","magra.webp","sobrepeso.webp","obesa.webp","bracos.webp","bunda.webp","pernas.webp","barriga.webp","peito.webp","costas.webp","knee-pain.webp","body-fine.webp",...CONFIG.RESULT_PHOTOS]); STEPS.forEach(s=>{ if(s.img) set.add(s.img); (s.options||[]).forEach(o=>{ const p=opt(o); if(isImg(p.icon)) set.add(p.icon); }); }); set.forEach(n=>{ const i=new Image(); i.src=IMG(n); }); };
+render();
+(window.requestIdleCallback||setTimeout)(preload);
+</script>
+</body>
+</html>
