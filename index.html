@@ -285,6 +285,169 @@ summary svg{width:18px;height:18px;color:var(--muted-fg);transition:transform .2
 details[open] summary svg{transform:rotate(180deg)}
 details p{padding:0 16px 14px;color:var(--muted-fg);font-size:14px;line-height:1.55}
 .fine{font-size:12px;color:var(--muted-fg);text-align:center;line-height:1.5;margin-top:16px}
+
+/* ---------- oferta v2 ---------- */
+.offer{padding-top:18px;padding-bottom:120px;background:linear-gradient(180deg,#fff 0,var(--bg) 340px)}
+.o-badge{display:flex;align-items:center;gap:7px;width:max-content;margin:0 auto 12px;background:#ecfdf5;color:#15803d;border:1px solid #bbf7d0;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:5px 12px;border-radius:999px}
+.o-badge i{width:8px;height:8px;border-radius:50%;background:var(--green);animation:ping 1.6s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.offer h1{font-size:25px;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+.offer .sub{margin-bottom:0}
+.o-hero{position:relative;margin-top:18px;border-radius:22px;overflow:hidden;box-shadow:0 12px 32px rgba(38,43,53,.16)}
+.o-hero img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 18%}
+.o-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,43,53,.30) 0,transparent 28%,transparent 60%,rgba(38,43,53,.35))}
+.o-chips{position:absolute;left:12px;right:12px;top:12px;display:flex;flex-wrap:wrap;gap:6px;z-index:2}
+.o-chips span{background:rgba(255,255,255,.94);font-size:11.5px;font-weight:600;padding:6px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.14)}
+.o-plan{position:relative;z-index:3;margin:-46px 10px 0;background:#fff;border-radius:20px;box-shadow:0 14px 36px rgba(38,43,53,.16);overflow:hidden}
+.o-plan .hd{background:linear-gradient(120deg,var(--primary),#e5739a);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.o-plan .hd b{font-size:15px;font-weight:700}
+.o-plan .hd span{font-size:11px;font-weight:600;background:rgba(255,255,255,.22);padding:3px 9px;border-radius:999px;white-space:nowrap}
+.o-plan .bd{padding:14px 16px 16px}
+.o-w{display:flex;align-items:center;gap:10px;padding-bottom:14px;margin-bottom:12px;border-bottom:1px dashed var(--border)}
+.o-w small{display:block;font-size:11px;color:var(--muted-fg);font-weight:500}
+.o-w b{font-size:22px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.o-w>div:last-child{text-align:right}
+.o-w .ln{flex:1;height:8px;border-radius:999px;background:var(--muted);position:relative;overflow:hidden}
+.o-w .ln i{position:absolute;inset:0;background:linear-gradient(90deg,#f6b5c9,var(--primary));transform-origin:left;animation:grow 1.4s .3s ease-out both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.o-kv{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+.o-kv div{display:flex;gap:9px;align-items:flex-start}
+.o-kv em{font-style:normal;width:30px;height:30px;border-radius:9px;background:var(--p10);display:flex;align-items:center;justify-content:center;font-size:15px;flex:none}
+.o-kv small{display:block;font-size:11px;color:var(--muted-fg);line-height:1.3}
+.o-kv b{display:block;font-size:13px;font-weight:600;line-height:1.3}
+.o-buy1{margin-top:20px;text-align:center}
+.o-pr{display:flex;align-items:baseline;justify-content:center;gap:8px;margin-bottom:12px}
+.o-pr s{color:var(--muted-fg);font-size:15px}
+.o-pr b{font-size:30px;font-weight:900;color:var(--fg);letter-spacing:-.02em}
+.o-pr small{font-size:13px;color:var(--muted-fg);font-weight:500}
+.o-pr .off{align-self:center;background:#fee2e2;color:#b91c1c;font-size:11px;font-weight:800;padding:3px 7px;border-radius:6px}
+.o-safe{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:12px;color:var(--muted-fg)}
+.o-sec{margin-top:44px}
+.o-kick{display:block;text-align:center;font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--primary);margin-bottom:6px}
+.o-sec h2{font-size:22px;font-weight:800;line-height:1.25;text-align:center;margin-bottom:18px;letter-spacing:-.01em}
+.o-why{display:flex;flex-direction:column;gap:10px}
+.o-why>div{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:16px;padding:16px;box-shadow:var(--shadow);border:1px solid #f1f2f4}
+.o-why .n{font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1;color:var(--primary);opacity:.9;flex:none;width:38px}
+.o-why b{display:block;font-size:15.5px;font-weight:700;margin-bottom:3px}
+.o-why p{font-size:13.5px;line-height:1.5;color:var(--muted-fg)}
+.o-vs{background:#fff;border-radius:18px;box-shadow:var(--shadow-lg);overflow:hidden}
+.o-vs .r{display:grid;grid-template-columns:1fr 1fr}
+.o-vs .r>div{padding:11px 12px;font-size:13px;line-height:1.4;display:flex;gap:7px;align-items:flex-start}
+.o-vs .r>div:first-child{color:var(--muted-fg);background:#fafafa}
+.o-vs .r>div:last-child{font-weight:600;background:var(--p05)}
+.o-vs .r+.r>div{border-top:1px solid #eef0f3}
+.o-vs .h>div{font-size:12px!important;font-weight:800!important;letter-spacing:.06em;text-transform:uppercase;justify-content:center}
+.o-vs .h>div:last-child{background:var(--primary)!important;color:#fff}
+.o-vs .x{color:#ef4444;font-weight:800;flex:none}
+.o-vs .ok{color:var(--green);font-weight:800;flex:none}
+.o-car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 8px;margin:0 -16px;padding-left:16px;padding-right:16px;scrollbar-width:none}
+.o-car::-webkit-scrollbar{display:none}
+.o-car{cursor:grab;user-select:none}
+.o-cw{position:relative}
+.o-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:10px}
+.o-nav .dots{margin-top:0}
+.o-nav .arr{width:36px;height:36px;border-radius:50%;background:#fff;border:1px solid var(--p35);color:var(--primary);font-size:24px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);padding-bottom:3px}
+.o-nav .arr:active{transform:scale(.92)}
+.o-proof .dots i{cursor:pointer}
+.o-t{flex:0 0 82%;scroll-snap-align:center;background:#fff;border-radius:18px;box-shadow:var(--shadow-lg);overflow:hidden;display:flex;flex-direction:column;padding:16px 16px 14px;gap:8px;position:relative}
+.o-t figcaption{display:flex;align-items:center;gap:10px}
+.o-t .av{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--p20);background:var(--p10);color:var(--primary);font-weight:800;display:flex;align-items:center;justify-content:center}
+.o-t figcaption b{display:block;font-size:14.5px;line-height:1.25}
+.o-t figcaption small{display:block;font-size:12px;color:var(--muted-fg)}
+.o-t .st{color:#f59e0b;font-size:17px;letter-spacing:2px;line-height:1}
+.o-t .st i{font-style:normal;color:#e5e7eb}
+.o-t blockquote{font-size:14px;line-height:1.55}
+.o-t .ph{width:100%;max-height:360px;object-fit:contain;background:#f4f1ee;border-radius:12px}
+.o-t .bdg{align-self:flex-start;font-size:11px;font-weight:700;color:#b45309;background:#fef3c7;border:1px solid #fde68a;padding:3px 9px;border-radius:999px}
+.o-tl{position:relative;padding-left:30px}
+.o-tl:before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--p20),var(--primary))}
+.o-tl>div{position:relative;background:#fff;border-radius:16px;padding:14px 16px;box-shadow:var(--shadow);margin-bottom:10px}
+.o-tl>div:before{content:"";position:absolute;left:-26px;top:17px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--primary)}
+.o-tl>div:last-child:before{background:var(--primary)}
+.o-tl small{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--primary)}
+.o-tl b{display:block;font-size:16px;font-weight:700;margin:1px 0 3px}
+.o-tl p{font-size:13.5px;line-height:1.5;color:var(--muted-fg)}
+.o-inc{background:#fff;border-radius:18px;box-shadow:var(--shadow-lg);padding:6px 16px}
+.o-inc>div{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #f1f2f4}
+.o-inc>div:last-child{border:0}
+.o-inc em{font-style:normal;width:40px;height:40px;border-radius:12px;background:var(--p10);display:flex;align-items:center;justify-content:center;font-size:19px;flex:none}
+.o-inc b{display:block;font-size:14.5px;font-weight:700;line-height:1.3;color:var(--fg)}
+.o-inc small{display:block;font-size:12.5px;color:var(--muted-fg);line-height:1.4}
+.o-inc .bn{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.06em;color:#fff;background:var(--orange);padding:2px 6px;border-radius:5px;margin-right:6px;vertical-align:2px}
+.o-cmp{display:flex;flex-direction:column;gap:8px;margin-bottom:22px}
+.o-cmp>div{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid var(--border);font-size:14px}
+.o-cmp>div b{font-variant-numeric:tabular-nums}
+.o-cmp>div.dim{color:var(--muted-fg)}
+.o-cmp>div.dim b{text-decoration:line-through;font-weight:500}
+.o-cmp>div.me{border:2px solid var(--green);background:#f0fdf4;font-weight:700}
+.o-cmp>div.me b{color:#15803d;font-size:16px}
+.o-price{background:#fff;border-radius:22px;padding:28px 18px 20px;text-align:center;position:relative;box-shadow:0 16px 40px rgba(209,71,117,.18);border:2px solid var(--primary)}
+.o-price .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--primary);color:#fff;font-size:11.5px;font-weight:800;padding:5px 14px;border-radius:999px;white-space:nowrap;letter-spacing:.06em}
+.o-price .pn{font-size:14px;font-weight:600;margin-bottom:6px}
+.o-price s{color:var(--muted-fg);font-size:15px}
+.o-price .now{font-size:52px;font-weight:900;color:var(--primary);line-height:1.05;letter-spacing:-.03em}
+.o-price .now small{font-size:16px;color:var(--fg);font-weight:600;letter-spacing:0}
+.o-price .day{display:inline-block;margin:6px 0 16px;font-size:12.5px;font-weight:600;background:var(--p10);color:var(--primary);padding:4px 10px;border-radius:999px}
+.o-pay{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:12px}
+.o-pay span{font-size:11.5px;font-weight:600;border:1px solid var(--border);border-radius:8px;padding:5px 9px;background:#fafafa}
+.o-guar{display:flex;gap:16px;align-items:center;margin-top:16px;background:linear-gradient(135deg,#f0fdf4,#fff);border:1px solid #bbf7d0;border-radius:18px;padding:16px}
+.o-guar .seal{width:74px;height:74px;border-radius:50%;flex:none;background:radial-gradient(circle,#22c55e 58%,#16a34a 60%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:10px;letter-spacing:.06em;line-height:1.1;box-shadow:0 0 0 4px #dcfce7,0 0 0 5px #bbf7d0}
+.o-guar .seal b{font-size:26px;letter-spacing:0}
+.o-guar p{font-size:13.5px;line-height:1.5}
+.o-guar p b{display:block;font-size:15px;margin-bottom:2px}
+.o-ways{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.o-ways>div{border-radius:16px;padding:14px 12px;font-size:13px;line-height:1.45}
+.o-ways b{display:block;font-size:14px;margin-bottom:6px}
+.o-ways .a{background:#f3f4f6;color:var(--muted-fg)}
+.o-ways .b{background:var(--p10);border:1.5px solid var(--primary)}
+.o-ways .b b{color:var(--primary)}
+.o-stk{position:fixed;left:0;right:0;bottom:0;z-index:45;background:rgba(255,255,255,.97);border-top:1px solid var(--border);box-shadow:0 -6px 24px rgba(0,0,0,.08);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .3s ease}
+.o-stk.on{transform:none}
+.o-stk .wrap{display:flex;align-items:center;gap:12px}
+.o-stk .p{flex:none;line-height:1.15}
+.o-stk .p s{font-size:12px;color:var(--muted-fg)}
+.o-stk .p b{display:block;font-size:20px;font-weight:900;color:var(--primary)}
+.o-stk .btn{padding:14px 12px;font-size:14px}
+.o-stk .p small{display:block;font-size:11px;font-weight:700;color:var(--red);font-variant-numeric:tabular-nums}
+.o-urg{background:linear-gradient(90deg,#b8325f,var(--primary),#b8325f);font-weight:600}
+.o-urg b{display:inline-block;background:#fff;color:var(--primary);border-radius:6px;padding:1px 8px;animation:tick 1s steps(2) infinite}
+@keyframes tick{50%{transform:scale(1.06)}}
+.o-tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px}
+.o-tags span{background:#fff;border:1px solid #fecaca;color:#b91c1c;font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px;box-shadow:var(--shadow)}
+.o-tags span:before{content:"✕ ";font-weight:800}
+.o-warn{background:#fef2f2;border:1px solid #fecaca;border-left:5px solid var(--red);border-radius:14px;padding:14px 16px}
+.o-warn>b{display:block;color:#b91c1c;font-size:15px;margin-bottom:6px}
+.o-warn p{font-size:14px;line-height:1.55;color:#7f1d1d}
+.o-warn p b{color:#7f1d1d}
+.o-warn .hl{margin-top:8px;font-weight:700;color:#b91c1c}
+.o-good{display:flex;gap:14px;align-items:center;margin-top:12px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:14px;padding:12px}
+.o-good img{width:84px;height:100px;object-fit:cover;object-position:top;border-radius:10px;flex:none}
+.o-good p{font-size:14px;line-height:1.5}
+.o-good p b{color:#15803d}
+.o-pic{position:relative;margin:0 0 12px;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);background:#f6f1ea}
+.o-pic img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 30%}
+.o-pic figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.95);font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.14)}
+.o-band{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.o-band img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 25%}
+.o-band>div{position:absolute;inset:auto 0 0 0;padding:48px 18px 18px;background:linear-gradient(transparent,rgba(38,43,53,.88));color:#fff}
+.o-band b{display:block;font-size:20px;font-weight:800;margin-bottom:4px}
+.o-band p{font-size:14px;line-height:1.45;opacity:.95}
+.o-note{text-align:center;font-size:13px;margin-top:12px;color:var(--fg)}
+.o-note b{color:var(--primary)}
+.o-clock{margin:0 0 14px;font-size:13.5px;font-weight:600;color:#b91c1c}
+.o-clock b{font-variant-numeric:tabular-nums;font-size:16px}
+.o-ways>div{display:flex;flex-direction:column}
+.o-ways .e{font-size:44px;line-height:1;margin:6px 0 10px;text-align:center;filter:grayscale(1)}
+.o-ways img{width:100%;height:130px;object-fit:cover;object-position:center 15%;border-radius:10px;margin-bottom:10px;background:#eee}
+.o-ways .a img{filter:grayscale(1) brightness(.92)}
+.o-ways .a{justify-content:flex-start}
+.o-exit{position:fixed;inset:0;z-index:100;background:rgba(17,20,26,.65);display:flex;align-items:center;justify-content:center;padding:20px;animation:fadeIn .2s both}
+.o-exit[hidden]{display:none}
+.o-exit .box{position:relative;background:#fff;border-radius:22px;max-width:380px;width:100%;padding:28px 20px 18px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35);animation:slideUp .3s both}
+.o-exit h3{font-size:21px;font-weight:800;line-height:1.25;margin-bottom:6px}
+.o-exit p{font-size:14px;color:var(--muted-fg);line-height:1.5}
+.o-exit .x{position:absolute;top:10px;right:12px;font-size:18px;color:var(--muted-fg);padding:6px}
+.o-exit .no{margin-top:12px;font-size:13px;color:var(--muted-fg);text-decoration:underline}
 @media (min-width:768px){
   h1.big{font-size:36px} h1.q{font-size:24px}
 }
@@ -319,7 +482,11 @@ const CONFIG = {
   VSL_BUTTON_AT: 289,              // segundo do vídeo em que aparece o botão de comprar
   // fotos que passam na tela "creando tu plan" (pasta img/)
   RESULT_PHOTOS: ["resultado-1.png","resultado-2.png","resultado-3.png"],
-  RESULT_CAPTION: "Resultados individuales. Pueden variar de persona a persona."
+  RESULT_CAPTION: "Resultados individuales. Pueden variar de persona a persona.",
+  // provas sociais da página final (pasta img/). Só use depoimentos REAIS e autorizados.
+  // foco: 'panza' | 'flacidez' | 'hormonas' | 'dolor' → aparecem primeiro para quem escolheu esse foco
+  // ex.: { img:"prueba-1.jpg", nombre:"María", edad:52, ciudad:"Guadalajara", texto:"…", foco:"panza" }
+  TESTIMONIOS: []
 };
 
 /* ---------- Pixel + UTMs ---------- */
@@ -808,45 +975,202 @@ function offer(s){
   track('ViewContent',{content_name:'oferta'}); hideCta();
   let secs=CONFIG.OFFER_MINUTES*60;
   const fmt=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
-  setTimeout(()=>{ const el=app.querySelector('.timer b'); timers.push(setInterval(()=>{ secs=Math.max(0,secs-1); el.textContent=fmt(secs); },1000));
+  setTimeout(()=>{ const els=[...app.querySelectorAll('.tmr')]; timers.push(setInterval(()=>{ secs=Math.max(0,secs-1); els.forEach(e=>e.textContent=fmt(secs)); },1000));
     app.querySelectorAll('.buy').forEach(a=>{ a.href=checkoutUrl(); a.onclick=()=>track('AddToCart'); });
+    /* "¡Espera!": ao tentar voltar no navegador, mostra o lembrete 1x */
+    const ex=app.querySelector('.o-exit');
+    if(ex && !offer.exitShown){ try{history.scrollRestoration='manual'}catch(e){} history.pushState({o:1},'');
+      const onPop=()=>{ removeEventListener('popstate',onPop); if(!ex.isConnected) return; offer.exitShown=true; ex.hidden=false; history.pushState({o:1},''); (window.fbq&&fbq('trackCustom','ExitIntent')); };
+      addEventListener('popstate',onPop); }
+    if(ex) ex.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>{ ex.hidden=true; });
     const box=app.querySelector('.vbox'); if(box){ const v=box.querySelector('video'), um=box.querySelector('.unmute'), bar=box.querySelector('.vbar i');
       if(!A.vsl_visto){ v.muted=true; v.play().catch(()=>{}); }
       um.onclick=e=>{ e.stopPropagation(); v.currentTime=0; v.muted=false; v.play().catch(()=>{}); um.remove(); };
       v.onclick=()=>{ if(um.isConnected) return um.click(); if(v.paused){v.play();box.classList.remove('is-paused');} else {v.pause();box.classList.add('is-paused');} };
       v.ontimeupdate=()=>{ if(v.duration) bar.style.width=(v.currentTime/v.duration*100)+'%'; };
-      v.onended=()=>box.classList.add('is-paused'); } });
+      v.onended=()=>box.classList.add('is-paused'); }
+    /* barra fixa de compra: aparece depois do 1º preço, some quando um bloco de preço está na tela */
+    const stk=app.querySelector('.o-stk'), b1=app.querySelector('.o-buy1'), pcs=[...app.querySelectorAll('.o-price,.o-ways')];
+    const onS=()=>{ if(!stk.isConnected) return removeEventListener('scroll',onS);
+      const past=b1.getBoundingClientRect().bottom<0, vis=pcs.some(e=>{const r=e.getBoundingClientRect(); return r.top<innerHeight&&r.bottom>0;});
+      stk.classList.toggle('on',past&&!vis); };
+    addEventListener('scroll',onS,{passive:true});
+    /* carrossel de provas */
+    const car=app.querySelector('.o-car'); if(car){ const dt=[...app.querySelectorAll('.o-proof .dots i')];
+      const step=()=>car.firstElementChild.offsetWidth+12, n=car.children.length;
+      car.addEventListener('scroll',()=>{ const i=Math.round(car.scrollLeft/step()); dt.forEach((d,k)=>d.classList.toggle('on',k===i)); },{passive:true});
+      /* passa sozinho a cada 2,5s; se a pessoa mexer, pausa 4s e ela passa como quiser (dedo, setas ou bolinhas) */
+      const cur=()=>Math.round(car.scrollLeft/step()), goTo=i=>car.scrollTo({left:((i%n)+n)%n*step(),behavior:'smooth'});
+      let hold=0; const pause=()=>{ hold=Date.now()+4000; };
+      ['pointerdown','touchstart','wheel'].forEach(e=>car.addEventListener(e,pause,{passive:true}));
+      app.querySelectorAll('.o-proof .arr').forEach(b=>b.onclick=()=>{ pause(); goTo(cur()+(+b.dataset.d)); });
+      dt.forEach((d,k)=>d.onclick=()=>{ pause(); goTo(k); });
+      /* arrastar com o mouse no computador */
+      let dx=null, sl=0; car.addEventListener('mousedown',e=>{ dx=e.clientX; sl=car.scrollLeft; car.style.scrollSnapType='none'; });
+      addEventListener('mousemove',e=>{ if(dx!==null) car.scrollLeft=sl-(e.clientX-dx); });
+      addEventListener('mouseup',()=>{ if(dx===null) return; dx=null; car.style.scrollSnapType=''; goTo(cur()); });
+      if(n>1) timers.push(setInterval(()=>{ if(Date.now()<hold) return; const r=car.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight) return;
+        goTo(cur()+1); },2500)); }
+  });
+  const f=focus(), nm=firstName(), min=A.minutos||'10 minutos';
   const art=(A.articulaciones||[]).filter(x=>!/Ninguna/.test(x)).map(x=>x.replace(/ sensibles?/,'').toLowerCase());
-  const buy=`<a class="btn green btn-pulse buy" href="#">Quiero mi plan de 21 días ${I.arrow.replace('<svg','<svg style="width:20px;height:20px"')}</a>`;
-  return `<div class="timer">Tu descuento está reservado por<b>${fmt(secs)}</b></div>
+  const artY=art.length>1?art.slice(0,-1).join(', ')+' y '+art[art.length-1]:(art[0]||'');
+  const comida=A.alimentacion&&!/todo/i.test(A.alimentacion)?A.alimentacion.replace('Soy ','').toLowerCase():'antiinflamatoria';
+  const hoy=+A.peso||0, meta=+A.peso_meta||0, baja=hoy>meta&&meta>0;
+  const price=CONFIG.PRICE+' '+CONFIG.CURRENCY, perDay=Math.ceil(parseFloat(String(CONFIG.PRICE).replace(/[^\d.]/g,''))/21);
+  const off=Math.round((1-parseFloat(CONFIG.PRICE.replace(/[^\d.]/g,''))/parseFloat(CONFIG.OLD_PRICE.replace(/[^\d.]/g,'')))*100);
+  const arrow=I.arrow.replace('<svg','<svg style="width:20px;height:20px"');
+  const buy=(t='Quiero mi plan de 21 días')=>`<a class="btn green btn-pulse buy" href="#">${t} ${arrow}</a>`;
+  const T=(CONFIG.TESTIMONIOS||[]).slice().sort((a,b)=>(b.foco===A.foco)-(a.foco===A.foco));
+  const proof=!T.length?'':`<section class="o-sec o-proof"><span class="o-kick">HISTORIAS REALES</span>
+      <h2>Mujeres como tú <span class="tp">ya empezaron</span></h2>
+      <div class="o-cw"><div class="o-car">${T.map(t=>`<figure class="o-t">
+        ${t.nombre?`<figcaption>${t.foto?`<img class="av" src="${IMG(t.foto)}" alt="" loading="lazy">`:`<span class="av">${t.nombre.charAt(0)}</span>`}<div><b>${t.nombre}</b><small>${[t.edad&&t.edad+' años',t.ciudad].filter(Boolean).join(' · ')}</small></div></figcaption>`:''}
+        ${t.estrellas?`<div class="st">${'★'.repeat(t.estrellas)}<i>${'★'.repeat(5-t.estrellas)}</i></div>`:''}
+        ${t.texto?`<blockquote>“${t.texto}”</blockquote>`:''}
+        ${t.img?`<img class="ph" src="${IMG(t.img)}" alt="" loading="lazy">`:''}
+        ${t.badge?`<span class="bdg">${t.badge}</span>`:''}</figure>`).join('')}</div></div>
+      ${T.length>1?`<div class="o-nav"><button class="arr" data-d="-1" aria-label="Anterior">‹</button><div class="dots">${T.map((t,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div><button class="arr" data-d="1" aria-label="Siguiente">›</button></div>`:''}
+      <p class="fine" style="margin-top:8px">Resultados individuales. Pueden variar de persona a persona.</p></section>`;
+  const pains=[...(A.sintomas||[]),...(A.zonas||[])].map(x=>Array.isArray(x)?x[1]:x).filter(x=>x&&!/Ninguno|Mejorar todo/i.test(x)).slice(0,6);
+  const cta=`Sí, quiero mi plan con ${off}% off`;
+  return `<div class="timer o-urg">⚠️ Tu ${off}% de descuento expira en <b class="tmr">${fmt(secs)}</b></div>
    <div class="screen nocta offer"><div class="wrap">
-    <h1>${firstName()?firstName()+', tu':'Tu'} plan <span class="tp">Bambú 21</span> está listo</h1>
-    <p class="sub" style="margin-bottom:0">Calistenia Asiática para ${focus().plan.toLowerCase()}, en casa, sin equipo y en ${A.minutos||'10 minutos'} al día.</p>
-    ${vslOn()?`<div class="vbox" style="margin-bottom:16px"><video playsinline webkit-playsinline preload="metadata" poster="${CONFIG.VSL_POSTER}" src="${CONFIG.VSL_URL}"></video>
+    <div class="o-badge"><i></i>PLAN PERSONALIZADO · LISTO</div>
+    <h1 style="text-align:center">${nm?nm+', tu':'Tu'} plan <span class="tp">Bambú 21</span> está listo</h1>
+    <p class="sub">Calistenia Asiática para ${f.plan.toLowerCase()}, en casa, sin equipo y en ${min} al día.</p>
+
+    ${vslOn()&&!A.vsl_visto?`<div class="vbox" style="margin-bottom:16px"><video playsinline webkit-playsinline preload="metadata" poster="${CONFIG.VSL_POSTER}" src="${CONFIG.VSL_URL}"></video>
       <button class="unmute">${A.vsl_visto?'▶ Ver el video otra vez':'🔊 Mira el video'}<small>Toca aquí para escuchar</small></button>
-      <div class="paused">▶</div><div class="vbar"><i></i></div></div>`:`<img class="heroimg" src="${IMG('woman-confident.jpg')}" alt="">`}
-    <div class="card" style="padding:16px"><p style="font-weight:700;margin-bottom:4px">Lo que recibes hoy:</p><ul class="ul">
-      <li>${I.check}<span><b>Reto de 21 días</b> con videos guiados paso a paso</span></li>
-      <li>${I.check}<span>Rutinas de ${A.minutos||'10 minutos'}, sin saltos y con opción sentada</span></li>
-      <li>${I.check}<span>Movimientos adaptados ${art.length?'para '+art.join(', '):'a tus articulaciones'}</span></li>
-      <li>${I.check}<span>Guía de alimentación ${A.alimentacion&&!/todo/i.test(A.alimentacion)?A.alimentacion.replace('Soy ','').toLowerCase():'antiinflamatoria'} con recetas mexicanas</span></li>
-      <li>${I.check}<span><b>Bono:</b> rutina de 5 minutos para dormir mejor</span></li>
-      <li>${I.check}<span><b>Bono:</b> calendario imprimible para marcar tu avance</span></li>
-    </ul></div>
-    <div class="price"><span class="tag">OFERTA DE HOY</span>
-      <s>${CONFIG.OLD_PRICE} ${CONFIG.CURRENCY}</s>
-      <div class="now">${CONFIG.PRICE}<small> ${CONFIG.CURRENCY}</small></div>
-      <p class="pm">Pago único · Acceso inmediato · Tarjeta u OXXO</p>${buy}</div>
-    <div class="guar"><div class="seal"><b>${CONFIG.GUARANTEE_DAYS}</b>DÍAS</div><p><b>Garantía total.</b> Si en ${CONFIG.GUARANTEE_DAYS} días no te gusta, te devolvemos el 100% de tu dinero, sin preguntas.</p></div>
-    <div class="faq"><h2>Preguntas frecuentes</h2>
+      <div class="paused">▶</div><div class="vbar"><i></i></div></div>`
+    :`<div class="o-hero"><img src="${IMG('woman-living-room.webp')}" alt="Mujer practicando Bambú 21 en casa">
+      <div class="o-chips"><span>🏠 En casa</span><span>⏱️ ${min}</span><span>🦵 Sin impacto</span></div></div>`}
+
+    <div class="o-plan"${vslOn()&&!A.vsl_visto?' style="margin-top:0"':''}>
+      <div class="hd"><b>Tu plan de 21 días</b><span>Nivel principiante</span></div>
+      <div class="bd">
+        ${baja?`<div class="o-w"><div><small>Hoy</small><b>${hoy} kg</b></div><div class="ln"><i></i></div><div><small>Tu meta</small><b class="tp">${meta} kg</b></div></div>`:''}
+        <div class="o-kv">
+          <div><em>🎯</em><span><small>Enfoque</small><b>${f.plan}</b></span></div>
+          <div><em>⏱️</em><span><small>Tiempo diario</small><b>${min}</b></span></div>
+          <div><em>🦵</em><span><small>Adaptado para</small><b>${art.length?artY.replace(/^./,c=>c.toUpperCase()):'Tus articulaciones'}</b></span></div>
+          <div><em>🥗</em><span><small>Alimentación</small><b>${comida.replace(/^./,c=>c.toUpperCase())}</b></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="o-buy1">
+      <div class="o-pr"><s>${CONFIG.OLD_PRICE}</s><b>${CONFIG.PRICE}</b><small>${CONFIG.CURRENCY} · pago único</small>${off>0?`<span class="off">-${off}%</span>`:''}</div>
+      ${buy(cta)}
+      <div class="o-safe"><span>🔒 Pago seguro</span><span>⚡ Acceso inmediato</span><span>🛡️ Garantía de ${CONFIG.GUARANTEE_DAYS} días</span></div>
+    </div>
+
+    <section class="o-sec o-pain"><span class="o-kick">TU DIAGNÓSTICO</span>
+      <h2>${nm?nm+', esto':'Esto'} es lo que <span class="tp">nos contaste</span></h2>
+      ${pains.length?`<div class="o-tags">${pains.map(p=>`<span>${p}</span>`).join('')}</div>`:''}
+      <div class="o-warn"><b>⚠️ Lo que pasa si no haces nada</b>
+        <p>Después de los 40, el cuerpo pierde entre <b>3% y 8% de masa muscular por década</b>. Menos músculo significa metabolismo más lento, más flacidez y más dificultad con ${f.short}.</p>
+        <p class="hl">Cada mes que esperas, cuesta un poco más revertirlo.</p></div>
+      <div class="o-good"><img src="${IMG('woman-confident.jpg')}" alt="" loading="lazy"><p><b>La buena noticia:</b> ese proceso se puede frenar con el estímulo correcto en los músculos profundos. Eso es exactamente lo que hace tu plan Bambú 21.</p></div>
+    </section>
+
+    <section class="o-sec"><span class="o-kick">EL MÉTODO</span>
+      <h2>¿Por qué funciona <span class="tp">después de los 40?</span></h2>
+      <figure class="o-pic"><img src="${IMG('of-metodo.webp')}" alt="Mujer haciendo Calistenia Asiática en su sala" loading="lazy" style="aspect-ratio:4/3;object-position:72% 85%;transform:scale(1.35);transform-origin:72% 80%"><figcaption>Así de simple: en tu sala, sin equipo</figcaption></figure>
+      <div class="o-why">
+        <div><span class="n">01</span><div><b>Despierta los músculos profundos</b><p>Movimientos lentos y controlados que llegan a los músculos que sostienen tu postura, tu abdomen y tus articulaciones, los que los ejercicios comunes no alcanzan.</p></div></div>
+        <div><span class="n">02</span><div><b>Cero impacto, cero saltos</b><p>Nada de correr ni brincar. Cada ejercicio tiene una versión suave y opción sentada, para que el dolor no sea una excusa.</p></div></div>
+        <div><span class="n">03</span><div><b>${min} que sí caben en tu día</b><p>Sin gimnasio, sin horarios y sin equipo. Lo haces en tu sala, a la hora que puedas, siguiendo el video.</p></div></div>
+      </div>
+    </section>
+
+    <section class="o-sec"><span class="o-kick">LA DIFERENCIA</span>
+      <h2>Lo que ya intentaste <span class="tp">vs. Bambú 21</span></h2>
+      <div class="o-vs">
+        <div class="r h"><div>Lo de siempre</div><div>Bambú 21</div></div>
+        ${[['Gimnasio con horarios y cuotas','En casa, a tu hora'],['Correr y saltar: duele la rodilla','Movimientos suaves sin impacto'],['Rutinas de 1 hora','Solo '+min+' al día'],['Dietas que no aguantas','Guía con comida mexicana'],['Hacerlo sola, sin guía','Videos paso a paso, día por día']]
+          .map(([a,b])=>`<div class="r"><div><span class="x">✕</span>${a}</div><div><span class="ok">✓</span>${b}</div></div>`).join('')}
+      </div>
+    </section>
+
+    ${proof}
+
+    <section class="o-sec o-band"><img src="${IMG('women-group.jpg')}" alt="Mujeres de 40+ con sus tapetes" loading="lazy">
+      <div><b>No lo vas a hacer sola</b><p>Únete a las mujeres de 40+ que decidieron volver a sentirse fuertes, en casa y a su ritmo.</p></div>
+    </section>
+
+    <section class="o-sec"><span class="o-kick">TU CAMINO</span>
+      <h2>Así serán <span class="tp">tus 21 días</span></h2>
+      <figure class="o-pic"><img src="${IMG('of-celular.webp')}" alt="Mujer siguiendo su rutina en el celular" loading="lazy"><figcaption>📱 Das play y sigues el video, día por día</figcaption></figure>
+      <div class="o-tl">
+        <div><small>SEMANA 1</small><b>Despertar</b><p>Aprendes los movimientos básicos con calma y activas los músculos que estaban "dormidos". Tu cuerpo empieza a moverse con menos rigidez.</p></div>
+        <div><small>SEMANA 2</small><b>Reafirmar</b><p>Sumamos series enfocadas en ${f.short}. La rutina ya se vuelve parte de tu día.</p></div>
+        <div><small>SEMANA 3</small><b>Transformar</b><p>Rutinas completas para ${f.plan.toLowerCase()}. Terminas con un hábito de ${min} que puedes seguir para siempre.</p></div>
+      </div>
+    </section>
+
+    <section class="o-sec"><span class="o-kick">TODO INCLUIDO</span>
+      <h2>Lo que recibes <span class="tp">hoy</span></h2>
+      <figure class="o-pic"><img src="${IMG('of-comida.webp')}" alt="Comida mexicana saludable" loading="lazy"><figcaption>🥗 Recetas mexicanas que sí te gustan</figcaption></figure>
+      <div class="o-inc">
+        <div><em>🎥</em><div><b>Reto Bambú 21</b><small>21 días de videos guiados, paso a paso</small></div></div>
+        <div><em>⏱️</em><div><b>Rutinas de ${min}</b><small>Sin saltos y con opción sentada</small></div></div>
+        <div><em>🦵</em><div><b>Movimientos adaptados</b><small>${art.length?'Cuidando tus '+artY:'Seguros para tus articulaciones'}</small></div></div>
+        <div><em>🥗</em><div><b>Guía de alimentación ${comida}</b><small>Con recetas mexicanas fáciles</small></div></div>
+        <div><em>🌙</em><div><b><span class="bn">BONO GRATIS</span>Rutina para dormir mejor</b><small>5 minutos antes de acostarte</small></div></div>
+        <div><em>📅</em><div><b><span class="bn">BONO GRATIS</span>Calendario imprimible</b><small>Para marcar cada día que cumples</small></div></div>
+      </div>
+      <p class="o-note">🎁 Los bonos se incluyen <b>solo con la oferta de hoy</b>.</p>
+    </section>
+
+    <section class="o-sec"><span class="o-kick">HAZ LA CUENTA</span>
+      <h2>Menos de lo que cuesta <span class="tp">un mes de gimnasio</span></h2>
+      <div class="o-cmp">
+        <div class="dim"><span>Mensualidad de gimnasio</span><b>≈ $600 MXN</b></div>
+        <div class="dim"><span>Paquete de clases de pilates</span><b>≈ $1,200 MXN</b></div>
+        <div class="me"><span>Bambú 21 completo</span><b>${price}</b></div>
+      </div>
+      <div class="o-price"><span class="tag">OFERTA DE HOY · -${off}%</span>
+        <p class="pn">Plan Bambú 21 + 2 bonos</p>
+        <s>${CONFIG.OLD_PRICE} ${CONFIG.CURRENCY}</s>
+        <div class="now">${CONFIG.PRICE}<small> ${CONFIG.CURRENCY}</small></div>
+        <span class="day">Menos de $${perDay} pesos al día</span>
+        <div class="o-clock">⏳ Este precio termina en <b class="tmr">${fmt(secs)}</b></div>
+        ${buy(cta)}
+        <div class="o-pay"><span>💳 Tarjeta</span><span>🏪 OXXO</span><span>🔒 Pago seguro</span></div>
+      </div>
+      <div class="o-guar"><div class="seal"><b>${CONFIG.GUARANTEE_DAYS}</b>DÍAS</div><p><b>Garantía sin riesgo</b>Pruébalo ${CONFIG.GUARANTEE_DAYS} días. Si no te gusta, te devolvemos el 100% de tu dinero, sin preguntas.</p></div>
+    </section>
+
+    <div class="faq o-sec"><span class="o-kick">DUDAS</span><h2>Preguntas frecuentes</h2>
       ${[['¿Sirve si nunca he hecho ejercicio?','Sí. El plan empieza en nivel principiante, con movimientos suaves y explicados paso a paso.'],
+         ['Ya intenté de todo y nada funcionó. ¿Por qué esto sí?','Porque no es más de lo mismo: no es impacto ni dieta extrema. Trabaja los músculos profundos con calma, algo que casi ninguna rutina común hace. Y si no te gusta, tienes '+CONFIG.GUARANTEE_DAYS+' días de garantía.'],
          ['¿Y si tengo dolor de rodillas o espalda?','Los ejercicios son sin impacto y tienen variantes sentada o en el piso. Si tienes alguna condición médica, consulta a tu médico antes de empezar.'],
+         ['Casi no tengo tiempo. ¿Lo voy a lograr?','Las rutinas duran '+min+'. Puedes hacerlas en la mañana, en la comida o antes de dormir.'],
          ['¿Necesito equipo?','No. Solo tu cuerpo y un espacio del tamaño de un tapete.'],
-         ['¿Cómo recibo el acceso?','Inmediatamente después del pago, en tu correo electrónico.']]
+         ['¿Cómo recibo el acceso?','Inmediatamente después del pago, en tu correo electrónico. Puedes verlo en el celular o en la computadora.']]
         .map(([q,a])=>`<details><summary>${q}${I.down}</summary><p>${a}</p></details>`).join('')}
     </div>
-    <div style="margin-top:24px">${buy}</div>
+
+    <section class="o-sec"><h2>${nm?nm+', hoy':'Hoy'} tienes <span class="tp">dos caminos</span></h2>
+      <div class="o-ways">
+        <div class="a"><img src="${IMG('of-dolor.webp')}" alt="" loading="lazy"><b>Seguir igual</b>La misma rutina, ${f.short} igual, esperando que cambie sola.</div>
+        <div class="b"><img src="${IMG('of-resultado.webp')}" alt="" loading="lazy"><b>Empezar hoy</b>${min} al día, en casa, con un plan hecho para ti.</div>
+      </div>
+      ${buy('Elijo empezar hoy')}
+      <p class="o-note" style="margin-top:12px">⏳ Tu descuento de ${off}% sigue reservado por <b class="tmr">${fmt(secs)}</b></p>
+    </section>
     <p class="fine">Los resultados varían de persona a persona y dependen de tu constancia. Este programa no sustituye la orientación médica.</p>
+  </div></div>
+  <div class="o-stk"><div class="wrap"><div class="p"><s>${CONFIG.OLD_PRICE}</s><b>${CONFIG.PRICE}</b><small class="tmr">${fmt(secs)}</small></div>${buy('Quiero mi plan')}</div></div>
+  <div class="o-exit" hidden><div class="box">
+    <button class="x" data-close aria-label="Cerrar">✕</button>
+    <span class="o-kick">¡ESPERA${nm?', '+nm.toUpperCase():''}!</span>
+    <h3>Tu plan personalizado ya está listo</h3>
+    <p>Si sales ahora, puedes perder tu descuento de <b>${off}%</b> y los bonos de hoy.</p>
+    <div class="o-pr" style="margin:14px 0"><s>${CONFIG.OLD_PRICE}</s><b>${CONFIG.PRICE}</b><small>${CONFIG.CURRENCY}</small></div>
+    ${buy('Quiero mi plan ahora')}
+    <button class="no" data-close>No, prefiero seguir igual</button>
   </div></div>`;
 }
 
