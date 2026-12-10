@@ -771,13 +771,18 @@ function vsl(s){
   setTimeout(()=>{
     const box=app.querySelector('.vbox'), v=box.querySelector('video'), um=box.querySelector('.unmute'), bar=box.querySelector('.vbar i'), buy=app.querySelector('.vbuy');
     let shown=false, sent=false;
+    /* retenção: dispara 1x cada marco, só depois que a pessoa ativou o som (VSLPlay) */
+    const marks=[[30,'VSL_30s'],[60,'VSL_1min'],[120,'VSL_2min'],[180,'VSL_3min'],[240,'VSL_4min']], pcts=[[25,'VSL_25'],[50,'VSL_50'],[75,'VSL_75'],[95,'VSL_100']], hit=new Set();
+    const progress=()=>{ if(!sent||!v.duration) return; const t=v.currentTime, p=t/v.duration*100;
+      marks.forEach(([s,n])=>{ if(t>=s&&!hit.has(n)){hit.add(n); window.fbq&&fbq('trackCustom',n);} });
+      pcts.forEach(([q,n])=>{ if(p>=q&&!hit.has(n)){hit.add(n); window.fbq&&fbq('trackCustom',n);} }); };
     const reveal=(scroll)=>{ if(shown) return; shown=true; buy.hidden=false; A.vsl_visto=true; store.set(); (window.fbq&&fbq('trackCustom','VSLButton'));
       buy.querySelectorAll('.buy').forEach(a=>{ a.href=checkoutUrl(); a.onclick=()=>track('AddToCart'); });
       if(scroll) setTimeout(()=>buy.scrollIntoView({behavior:'smooth',block:'center'}),150); };
     v.muted=true; v.play().catch(()=>{});
     um.onclick=e=>{ e.stopPropagation(); v.currentTime=0; v.muted=false; v.play().catch(()=>{}); um.remove(); if(!sent){sent=true; (window.fbq&&fbq('trackCustom','VSLPlay'));} };
     v.onclick=()=>{ if(um.isConnected) return um.click(); if(v.paused){v.play();box.classList.remove('is-paused');} else {v.pause();box.classList.add('is-paused');} };
-    v.ontimeupdate=()=>{ if(v.duration) bar.style.width=(v.currentTime/v.duration*100)+'%'; if(!um.isConnected && v.currentTime>=CONFIG.VSL_BUTTON_AT) reveal(true); };
+    v.ontimeupdate=()=>{ if(v.duration) bar.style.width=(v.currentTime/v.duration*100)+'%'; progress(); if(!um.isConnected && v.currentTime>=CONFIG.VSL_BUTTON_AT) reveal(true); };
     v.onended=()=>{ reveal(true); box.classList.add('is-paused'); };
     buy.querySelector('.more').onclick=go;
     if(A.vsl_visto) reveal(false);
